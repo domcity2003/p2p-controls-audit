@@ -15,3 +15,7 @@ dependencies = [
   "pytest",
   "lxml",
 ]
+
+[tool.uv]
+# cvxopt ships a DLL that Windows Application Control blocks on this machine; pm4py falls back to scipy for LP.
+override-dependencies = ["cvxopt; sys_platform == 'never'"]

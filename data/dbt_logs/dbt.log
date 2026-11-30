@@ -1715,3 +1715,1813 @@ parsing.
 [0m20:59:20.296674 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0BF9DDEB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0BEC9F560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0BF297A10>]}
 [0m20:59:20.296674 [debug] [MainThread]: Flushing usage events
 [0m20:59:21.022934 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:00:53.662736 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E74A3380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E787D730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E6CAE060>]}
+
+
+============================== 21:00:53.703789 | 305ec7f8-7816-43c7-982d-109803b46a8d ==============================
+[0m21:00:53.703789 [info ] [MainThread]: Running with dbt=1.12.7
+[0m21:00:53.704799 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'True', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt build --project-dir dbt --profiles-dir dbt -q', 'log_path': 'dbt\\..\\data\\dbt_logs'}
+[0m21:00:54.035077 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `log-path` config in `dbt_project.yml` has been deprecated, and will no
+longer be supported in a future version of dbt-core. If you wish to write dbt
+logs to a custom directory, please use the --log-path CLI flag or DBT_LOG_PATH
+env var instead.
+[0m21:00:54.036077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E9487860>]}
+[0m21:00:54.036583 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `target-path` config in `dbt_project.yml` has been deprecated, and will no
+longer be supported in a future version of dbt-core. If you wish to write dbt
+artifacts to a custom directory, please use the --target-path CLI flag or
+DBT_TARGET_PATH env var instead.
+[0m21:00:54.036583 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E9487860>]}
+[0m21:00:54.186724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E6FDAE40>]}
+[0m21:00:54.265564 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E8E99EE0>]}
+[0m21:00:54.270001 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m21:00:54.722305 [debug] [MainThread]: checksum: 6a905b909f420aa7ce32f93ecb8261da4062f9ecdd9d1940ea3f23afbba52cca, vars: {}, profile: p2p_audit, target: dev, version: 1.12.7
+[0m21:00:54.878777 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m21:00:54.880775 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E78DEC60>]}
+[0m21:00:57.061565 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'stg_cases' in
+package 'p2p_audit' (models\staging\stg.yml). Arguments to generic tests should
+be nested under the `arguments` property.
+[0m21:00:57.061565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EA8A2C00>]}
+[0m21:00:57.228875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB6C6DE0>]}
+[0m21:00:57.373521 [debug] [MainThread]: Wrote artifact WritableManifest to dbt\../data/dbt_target\manifest.json
+[0m21:00:57.377537 [debug] [MainThread]: Wrote artifact SemanticManifest to dbt\../data/dbt_target\semantic_manifest.json
+[0m21:00:57.427601 [debug] [MainThread]: Wrote artifact OsiDocument to dbt\../data/dbt_target\osi_document.json
+[0m21:00:57.616924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB73A6C0>]}
+[0m21:00:57.618464 [info ] [MainThread]: Found 7 models, 24 data tests, 2 sources, 512 macros
+[0m21:00:57.621523 [info ] [MainThread]: 
+[0m21:00:57.621523 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m21:00:57.621523 [info ] [MainThread]: 
+[0m21:00:57.623051 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m21:00:57.629116 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_p2p'
+[0m21:00:57.855446 [debug] [ThreadPool]: Using duckdb connection "list_p2p"
+[0m21:00:57.855446 [debug] [ThreadPool]: On list_p2p: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "connection_name": "list_p2p"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"p2p"'
+    
+  
+  
+[0m21:00:57.856447 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:00:57.905210 [debug] [ThreadPool]: SQL status: OK in 0.049 seconds
+[0m21:00:57.906990 [debug] [ThreadPool]: On list_p2p: Close
+[0m21:00:57.908008 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_p2p, now create_p2p_main)
+[0m21:00:57.909018 [debug] [ThreadPool]: Creating schema "database: "p2p"
+schema: "main"
+"
+[0m21:00:57.917371 [debug] [ThreadPool]: Using duckdb connection "create_p2p_main"
+[0m21:00:57.918394 [debug] [ThreadPool]: On create_p2p_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "connection_name": "create_p2p_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='p2p'
+        and type != 'duckdb'
+    
+  
+[0m21:00:57.918394 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:00:57.920506 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m21:00:57.921699 [debug] [ThreadPool]: Using duckdb connection "create_p2p_main"
+[0m21:00:57.921699 [debug] [ThreadPool]: On create_p2p_main: BEGIN
+[0m21:00:57.921699 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m21:00:57.923353 [debug] [ThreadPool]: Using duckdb connection "create_p2p_main"
+[0m21:00:57.923353 [debug] [ThreadPool]: On create_p2p_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "connection_name": "create_p2p_main"} */
+
+    
+    
+        create schema if not exists "p2p"."main"
+    
+[0m21:00:57.923353 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m21:00:57.924913 [debug] [ThreadPool]: On create_p2p_main: COMMIT
+[0m21:00:57.925920 [debug] [ThreadPool]: Using duckdb connection "create_p2p_main"
+[0m21:00:57.925920 [debug] [ThreadPool]: On create_p2p_main: COMMIT
+[0m21:00:57.926426 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m21:00:57.926931 [debug] [ThreadPool]: On create_p2p_main: Close
+[0m21:00:57.927939 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_p2p_main'
+[0m21:00:57.934808 [debug] [ThreadPool]: Using duckdb connection "list_p2p_main"
+[0m21:00:57.934808 [debug] [ThreadPool]: On list_p2p_main: BEGIN
+[0m21:00:57.934808 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:00:57.935814 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m21:00:57.935814 [debug] [ThreadPool]: Using duckdb connection "list_p2p_main"
+[0m21:00:57.936813 [debug] [ThreadPool]: On list_p2p_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "connection_name": "list_p2p_main"} */
+select
+      'p2p' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'p2p'
+  
+[0m21:00:57.944815 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m21:00:57.948008 [debug] [ThreadPool]: On list_p2p_main: ROLLBACK
+[0m21:00:57.948008 [debug] [ThreadPool]: On list_p2p_main: Close
+[0m21:00:57.950988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB85D1F0>]}
+[0m21:00:57.951996 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:00:57.951996 [debug] [MainThread]: On master: BEGIN
+[0m21:00:57.951996 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:00:57.953124 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m21:00:57.953124 [debug] [MainThread]: On master: COMMIT
+[0m21:00:57.953124 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:00:57.954313 [debug] [MainThread]: On master: COMMIT
+[0m21:00:57.955315 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m21:00:57.955315 [debug] [MainThread]: On master: Close
+[0m21:00:57.961601 [debug] [Thread-1 (]: Began running node model.p2p_audit.dim_item_category
+[0m21:00:57.961601 [debug] [Thread-2 (]: Began running node model.p2p_audit.stg_cases
+[0m21:00:57.962602 [debug] [Thread-3 (]: Began running node model.p2p_audit.stg_events
+[0m21:00:57.963702 [info ] [Thread-1 (]: 1 of 31 START sql table model main.dim_item_category ........................... [RUN]
+[0m21:00:57.963702 [info ] [Thread-2 (]: 2 of 31 START sql view model main.stg_cases .................................... [RUN]
+[0m21:00:57.964701 [info ] [Thread-3 (]: 3 of 31 START sql view model main.stg_events ................................... [RUN]
+[0m21:00:57.964701 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.p2p_audit.dim_item_category'
+[0m21:00:57.964701 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.p2p_audit.stg_cases'
+[0m21:00:57.966200 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.p2p_audit.stg_events'
+[0m21:00:57.966200 [debug] [Thread-1 (]: Began compiling node model.p2p_audit.dim_item_category
+[0m21:00:57.967210 [debug] [Thread-2 (]: Began compiling node model.p2p_audit.stg_cases
+[0m21:00:57.967210 [debug] [Thread-3 (]: Began compiling node model.p2p_audit.stg_events
+[0m21:00:57.972455 [debug] [Thread-1 (]: Writing injected SQL for node "model.p2p_audit.dim_item_category"
+[0m21:00:57.975455 [debug] [Thread-2 (]: Writing injected SQL for node "model.p2p_audit.stg_cases"
+[0m21:00:57.977675 [debug] [Thread-3 (]: Writing injected SQL for node "model.p2p_audit.stg_events"
+[0m21:00:57.979189 [debug] [Thread-1 (]: Began executing node model.p2p_audit.dim_item_category
+[0m21:00:57.979189 [debug] [Thread-3 (]: Began executing node model.p2p_audit.stg_events
+[0m21:00:57.980536 [debug] [Thread-2 (]: Began executing node model.p2p_audit.stg_cases
+[0m21:00:57.981804 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:57.984009 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+select database_name, type from duckdb_databases()
+[0m21:00:57.984009 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:00:57.985235 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m21:00:57.987233 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:57.988233 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_cases"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('p2p')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m21:00:57.988233 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m21:00:57.998613 [debug] [Thread-2 (]: SQL status: OK in 0.009 seconds
+[0m21:00:58.032619 [debug] [Thread-2 (]: Writing runtime sql for node "model.p2p_audit.stg_cases"
+[0m21:00:58.034701 [debug] [Thread-3 (]: Writing runtime sql for node "model.p2p_audit.stg_events"
+[0m21:00:58.089431 [debug] [Thread-1 (]: Writing runtime sql for node "model.p2p_audit.dim_item_category"
+[0m21:00:58.090430 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.091443 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: BEGIN
+[0m21:00:58.091443 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.092440 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.092440 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: BEGIN
+[0m21:00:58.093731 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.093731 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: BEGIN
+[0m21:00:58.094733 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m21:00:58.094733 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.095731 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_cases"} */
+
+  
+  create view "p2p"."main"."stg_cases__dbt_tmp" as (
+    -- One row per purchase-order item (the "case" in the XES log).
+select
+    case_id,
+    "Purchasing Document"             as purchasing_document,
+    "Item"                            as item,
+    "Vendor"                          as vendor,
+    "Name"                            as vendor_name,
+    "Company"                         as company,
+    "Document Type"                   as document_type,
+    "Item Type"                       as item_type,
+    "Item Category"                   as item_category,
+    "Spend area text"                 as spend_area,
+    "Sub spend area text"             as sub_spend_area,
+    "Spend classification text"       as spend_classification,
+    "Source"                          as source_system,
+    ("GR-Based Inv. Verif." = 'true') as gr_based_inv_verif,
+    ("Goods Receipt" = 'true')        as gr_expected
+from "p2p"."main"."raw_cases"
+  );
+
+[0m21:00:58.096856 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.096856 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.097890 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.097890 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_events"} */
+
+  
+  create view "p2p"."main"."stg_events__dbt_tmp" as (
+    -- One row per event. Light typing and renaming only; nothing is dropped.
+select
+    case_id,
+    seq,
+    activity,
+    ts,
+    user_name,
+    case when user_name = 'NONE' then 'none'
+         when user_name like 'batch%' then 'batch'
+         else 'human' end                               as user_type,
+    net_worth_eur,
+    -- The log has a handful of impossible dates (1948, 1993, ...). Flag, do not delete.
+    (ts < timestamp '2017-01-01')                       as bad_timestamp
+from "p2p"."main"."raw_events"
+  );
+
+[0m21:00:58.097890 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.099039 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.107204 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.108204 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+
+    
+
+    create  table
+      "p2p"."main"."dim_item_category__dbt_tmp"
+  
+    
+    as (
+      -- The four item categories defined by the BPI 2019 dataset, with the intended flow of each.
+select * from (values
+  ('3-way match, invoice after GR',  true,  'PO -> goods receipt -> invoice receipt -> payment (GR-based invoice verification is ON)'),
+  ('3-way match, invoice before GR', true,  'PO -> goods receipt and invoice receipt in either order -> payment'),
+  ('2-way match',                    false, 'PO -> invoice receipt -> payment (no goods receipt expected)'),
+  ('Consignment',                    true,  'PO -> goods receipt (vendor-held stock; no invoice expected in this log)')
+) t(item_category, gr_required, intended_flow)
+    );
+    
+  
+[0m21:00:58.109205 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_cases"} */
+alter view "p2p"."main"."stg_cases" rename to "stg_cases__dbt_backup"
+[0m21:00:58.109205 [debug] [Thread-3 (]: SQL status: OK in 0.010 seconds
+[0m21:00:58.112383 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.112383 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_events"} */
+alter view "p2p"."main"."stg_events" rename to "stg_events__dbt_backup"
+[0m21:00:58.113682 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m21:00:58.119680 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.119680 [debug] [Thread-2 (]: SQL status: OK in 0.010 seconds
+[0m21:00:58.120682 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'p2p'
+      AND schema_name = 'main'
+      AND table_name = 'dim_item_category'
+  
+[0m21:00:58.124704 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.124704 [debug] [Thread-3 (]: SQL status: OK in 0.012 seconds
+[0m21:00:58.125703 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_cases"} */
+alter view "p2p"."main"."stg_cases__dbt_tmp" rename to "stg_cases"
+[0m21:00:58.129220 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.130219 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m21:00:58.130219 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_events"} */
+alter view "p2p"."main"."stg_events__dbt_tmp" rename to "stg_events"
+[0m21:00:58.131219 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:00:58.136092 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.152660 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: COMMIT
+[0m21:00:58.153657 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+alter table "p2p"."main"."dim_item_category" rename to "dim_item_category__dbt_backup"
+[0m21:00:58.153657 [debug] [Thread-3 (]: SQL status: OK in 0.017 seconds
+[0m21:00:58.154658 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.156869 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: COMMIT
+[0m21:00:58.156869 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: COMMIT
+[0m21:00:58.157871 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.157871 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.158870 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: COMMIT
+[0m21:00:58.160915 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.162249 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.162249 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+alter table "p2p"."main"."dim_item_category__dbt_tmp" rename to "dim_item_category"
+[0m21:00:58.167187 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.stg_cases"
+[0m21:00:58.168186 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m21:00:58.168186 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_cases"} */
+
+      drop view if exists "p2p"."main"."stg_cases__dbt_backup" cascade
+    
+[0m21:00:58.171087 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.stg_events"
+[0m21:00:58.171087 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.172093 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.stg_events"} */
+
+      drop view if exists "p2p"."main"."stg_events__dbt_backup" cascade
+    
+[0m21:00:58.181336 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: COMMIT
+[0m21:00:58.182335 [debug] [Thread-2 (]: SQL status: OK in 0.010 seconds
+[0m21:00:58.182335 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.184797 [debug] [Thread-2 (]: On model.p2p_audit.stg_cases: Close
+[0m21:00:58.185810 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: COMMIT
+[0m21:00:58.186813 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m21:00:58.189319 [debug] [Thread-3 (]: On model.p2p_audit.stg_events: Close
+[0m21:00:58.190328 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.191687 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.dim_item_category"
+[0m21:00:58.192797 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.dim_item_category"} */
+
+      drop table if exists "p2p"."main"."dim_item_category__dbt_backup" cascade
+    
+[0m21:00:58.192797 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB724DA0>]}
+[0m21:00:58.193885 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EAEC46E0>]}
+[0m21:00:58.194886 [info ] [Thread-2 (]: 2 of 31 OK created sql view model main.stg_cases ............................... [[32mOK[0m in 0.22s]
+[0m21:00:58.194886 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.196389 [info ] [Thread-3 (]: 3 of 31 OK created sql view model main.stg_events .............................. [[32mOK[0m in 0.22s]
+[0m21:00:58.197399 [debug] [Thread-2 (]: Finished running node model.p2p_audit.stg_cases
+[0m21:00:58.199506 [debug] [Thread-1 (]: On model.p2p_audit.dim_item_category: Close
+[0m21:00:58.199506 [debug] [Thread-3 (]: Finished running node model.p2p_audit.stg_events
+[0m21:00:58.200521 [debug] [Thread-4 (]: Began running node test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e
+[0m21:00:58.200521 [debug] [Thread-2 (]: Began running node test.p2p_audit.not_null_stg_cases_case_id.7f29518389
+[0m21:00:58.201521 [debug] [Thread-3 (]: Began running node test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4
+[0m21:00:58.201521 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EA8B5490>]}
+[0m21:00:58.202811 [info ] [Thread-4 (]: 4 of 31 START test accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment  [RUN]
+[0m21:00:58.203810 [info ] [Thread-2 (]: 5 of 31 START test not_null_stg_cases_case_id .................................. [RUN]
+[0m21:00:58.203810 [info ] [Thread-3 (]: 6 of 31 START test not_null_stg_cases_item_category ............................ [RUN]
+[0m21:00:58.203810 [info ] [Thread-1 (]: 1 of 31 OK created sql table model main.dim_item_category ...................... [[32mOK[0m in 0.24s]
+[0m21:00:58.205124 [debug] [Thread-4 (]: Acquiring new duckdb connection 'test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e'
+[0m21:00:58.206312 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.p2p_audit.stg_cases, now test.p2p_audit.not_null_stg_cases_case_id.7f29518389)
+[0m21:00:58.206312 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.p2p_audit.stg_events, now test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4)
+[0m21:00:58.207315 [debug] [Thread-1 (]: Finished running node model.p2p_audit.dim_item_category
+[0m21:00:58.208315 [debug] [Thread-4 (]: Began compiling node test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e
+[0m21:00:58.208315 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.not_null_stg_cases_case_id.7f29518389
+[0m21:00:58.209314 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4
+[0m21:00:58.209314 [debug] [Thread-1 (]: Began running node test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a
+[0m21:00:58.217314 [debug] [Thread-4 (]: Writing injected SQL for node "test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e"
+[0m21:00:58.229073 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"
+[0m21:00:58.236080 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4"
+[0m21:00:58.237080 [info ] [Thread-1 (]: 7 of 31 START test not_null_stg_cases_vendor ................................... [RUN]
+[0m21:00:58.238078 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.p2p_audit.dim_item_category, now test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a)
+[0m21:00:58.238078 [debug] [Thread-1 (]: Began compiling node test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a
+[0m21:00:58.246139 [debug] [Thread-1 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a"
+[0m21:00:58.248147 [debug] [Thread-2 (]: Began executing node test.p2p_audit.not_null_stg_cases_case_id.7f29518389
+[0m21:00:58.248147 [debug] [Thread-3 (]: Began executing node test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4
+[0m21:00:58.249147 [debug] [Thread-4 (]: Began executing node test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e
+[0m21:00:58.250280 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"
+[0m21:00:58.251279 [debug] [Thread-1 (]: Began executing node test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a
+[0m21:00:58.252770 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_cases_case_id.7f29518389: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('p2p')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m21:00:58.253767 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:00:58.255770 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.275925 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"
+[0m21:00:58.276931 [debug] [Thread-4 (]: Writing runtime sql for node "test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e"
+[0m21:00:58.278932 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4"
+[0m21:00:58.281166 [debug] [Thread-1 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a"
+[0m21:00:58.283763 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"
+[0m21:00:58.284753 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e"
+[0m21:00:58.284753 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_cases_case_id.7f29518389: BEGIN
+[0m21:00:58.284753 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4"
+[0m21:00:58.285750 [debug] [Thread-4 (]: On test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e: BEGIN
+[0m21:00:58.285750 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a"
+[0m21:00:58.286751 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4: BEGIN
+[0m21:00:58.286751 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m21:00:58.287752 [debug] [Thread-1 (]: On test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a: BEGIN
+[0m21:00:58.287752 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.287752 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:00:58.289257 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:00:58.289257 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"
+[0m21:00:58.289257 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.291052 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_cases_case_id.7f29518389: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_cases_case_id.7f29518389"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select case_id
+from "p2p"."main"."stg_cases"
+where case_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.291052 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e"
+[0m21:00:58.292100 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.292100 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m21:00:58.292100 [debug] [Thread-4 (]: On test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        item_category as value_field,
+        count(*) as n_records
+
+    from "p2p"."main"."stg_cases"
+    group by item_category
+
+)
+
+select *
+from all_values
+where value_field not in (
+    '3-way match, invoice after GR','3-way match, invoice before GR','2-way match','Consignment'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.293196 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a"
+[0m21:00:58.293196 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4"
+[0m21:00:58.294417 [debug] [Thread-1 (]: On test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select vendor
+from "p2p"."main"."stg_cases"
+where vendor is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.294417 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select item_category
+from "p2p"."main"."stg_cases"
+where item_category is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.295848 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.299833 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_cases_case_id.7f29518389: ROLLBACK
+[0m21:00:58.299833 [debug] [Thread-4 (]: SQL status: OK in 0.006 seconds
+[0m21:00:58.300835 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m21:00:58.300835 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_cases_case_id.7f29518389: Close
+[0m21:00:58.302107 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m21:00:58.303106 [debug] [Thread-4 (]: On test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e: ROLLBACK
+[0m21:00:58.304122 [info ] [Thread-2 (]: 5 of 31 PASS not_null_stg_cases_case_id ........................................ [[32mPASS[0m in 0.10s]
+[0m21:00:58.306108 [debug] [Thread-1 (]: On test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a: ROLLBACK
+[0m21:00:58.308208 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4: ROLLBACK
+[0m21:00:58.308208 [debug] [Thread-2 (]: Finished running node test.p2p_audit.not_null_stg_cases_case_id.7f29518389
+[0m21:00:58.308208 [debug] [Thread-4 (]: On test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e: Close
+[0m21:00:58.309679 [debug] [Thread-2 (]: Began running node test.p2p_audit.unique_stg_cases_case_id.7f30147ef7
+[0m21:00:58.309679 [debug] [Thread-1 (]: On test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a: Close
+[0m21:00:58.310857 [info ] [Thread-2 (]: 8 of 31 START test unique_stg_cases_case_id .................................... [RUN]
+[0m21:00:58.310857 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4: Close
+[0m21:00:58.311866 [info ] [Thread-4 (]: 4 of 31 PASS accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment  [[32mPASS[0m in 0.11s]
+[0m21:00:58.313006 [info ] [Thread-1 (]: 7 of 31 PASS not_null_stg_cases_vendor ......................................... [[32mPASS[0m in 0.07s]
+[0m21:00:58.313006 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_cases_case_id.7f29518389, now test.p2p_audit.unique_stg_cases_case_id.7f30147ef7)
+[0m21:00:58.314006 [info ] [Thread-3 (]: 6 of 31 PASS not_null_stg_cases_item_category .................................. [[32mPASS[0m in 0.11s]
+[0m21:00:58.315007 [debug] [Thread-4 (]: Finished running node test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e
+[0m21:00:58.315007 [debug] [Thread-1 (]: Finished running node test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a
+[0m21:00:58.316181 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.unique_stg_cases_case_id.7f30147ef7
+[0m21:00:58.316181 [debug] [Thread-3 (]: Finished running node test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4
+[0m21:00:58.317578 [debug] [Thread-4 (]: Began running node test.p2p_audit.assert_events_chronological_per_item
+[0m21:00:58.317578 [debug] [Thread-1 (]: Began running node test.p2p_audit.assert_every_item_has_one_po_create
+[0m21:00:58.329004 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.unique_stg_cases_case_id.7f30147ef7"
+[0m21:00:58.330004 [debug] [Thread-3 (]: Began running node test.p2p_audit.assert_row_counts_match_published
+[0m21:00:58.330004 [info ] [Thread-4 (]: 9 of 31 START test assert_events_chronological_per_item ........................ [RUN]
+[0m21:00:58.331006 [info ] [Thread-1 (]: 10 of 31 START test assert_every_item_has_one_po_create ........................ [RUN]
+[0m21:00:58.332005 [info ] [Thread-3 (]: 11 of 31 START test assert_row_counts_match_published .......................... [RUN]
+[0m21:00:58.332005 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.p2p_audit.accepted_values_stg_cases_item_category__3_way_match_invoice_after_GR__3_way_match_invoice_before_GR__2_way_match__Consignment.97e67e7e2e, now test.p2p_audit.assert_events_chronological_per_item)
+[0m21:00:58.333161 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_cases_vendor.7a8e67b50a, now test.p2p_audit.assert_every_item_has_one_po_create)
+[0m21:00:58.334161 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_cases_item_category.fca3caaeb4, now test.p2p_audit.assert_row_counts_match_published)
+[0m21:00:58.334161 [debug] [Thread-4 (]: Began compiling node test.p2p_audit.assert_events_chronological_per_item
+[0m21:00:58.335161 [debug] [Thread-2 (]: Began executing node test.p2p_audit.unique_stg_cases_case_id.7f30147ef7
+[0m21:00:58.335161 [debug] [Thread-1 (]: Began compiling node test.p2p_audit.assert_every_item_has_one_po_create
+[0m21:00:58.335161 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.assert_row_counts_match_published
+[0m21:00:58.338189 [debug] [Thread-4 (]: Writing injected SQL for node "test.p2p_audit.assert_events_chronological_per_item"
+[0m21:00:58.340190 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.unique_stg_cases_case_id.7f30147ef7"
+[0m21:00:58.342204 [debug] [Thread-1 (]: Writing injected SQL for node "test.p2p_audit.assert_every_item_has_one_po_create"
+[0m21:00:58.345205 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.assert_row_counts_match_published"
+[0m21:00:58.346701 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.unique_stg_cases_case_id.7f30147ef7"
+[0m21:00:58.347702 [debug] [Thread-1 (]: Began executing node test.p2p_audit.assert_every_item_has_one_po_create
+[0m21:00:58.347702 [debug] [Thread-4 (]: Began executing node test.p2p_audit.assert_events_chronological_per_item
+[0m21:00:58.348704 [debug] [Thread-2 (]: On test.p2p_audit.unique_stg_cases_case_id.7f30147ef7: BEGIN
+[0m21:00:58.348704 [debug] [Thread-3 (]: Began executing node test.p2p_audit.assert_row_counts_match_published
+[0m21:00:58.351701 [debug] [Thread-1 (]: Writing runtime sql for node "test.p2p_audit.assert_every_item_has_one_po_create"
+[0m21:00:58.353700 [debug] [Thread-4 (]: Writing runtime sql for node "test.p2p_audit.assert_events_chronological_per_item"
+[0m21:00:58.354700 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:00:58.356699 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.assert_row_counts_match_published"
+[0m21:00:58.358170 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.358170 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.assert_events_chronological_per_item"
+[0m21:00:58.359170 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.unique_stg_cases_case_id.7f30147ef7"
+[0m21:00:58.359170 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.assert_every_item_has_one_po_create"
+[0m21:00:58.360250 [debug] [Thread-4 (]: On test.p2p_audit.assert_events_chronological_per_item: BEGIN
+[0m21:00:58.360250 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.assert_row_counts_match_published"
+[0m21:00:58.360250 [debug] [Thread-2 (]: On test.p2p_audit.unique_stg_cases_case_id.7f30147ef7: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.unique_stg_cases_case_id.7f30147ef7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    case_id as unique_field,
+    count(*) as n_records
+
+from "p2p"."main"."stg_cases"
+where case_id is not null
+group by case_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.361729 [debug] [Thread-1 (]: On test.p2p_audit.assert_every_item_has_one_po_create: BEGIN
+[0m21:00:58.361729 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m21:00:58.361729 [debug] [Thread-3 (]: On test.p2p_audit.assert_row_counts_match_published: BEGIN
+[0m21:00:58.362817 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:00:58.363847 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:00:58.363847 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m21:00:58.364846 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.assert_events_chronological_per_item"
+[0m21:00:58.365846 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.365846 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.365846 [debug] [Thread-4 (]: On test.p2p_audit.assert_events_chronological_per_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.assert_events_chronological_per_item"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- The order of events in the log must match timestamp order (all ordering logic relies on seq).
+select case_id from (
+  select case_id, ts, lag(ts) over (partition by case_id order by seq) as prev_ts
+  from "p2p"."main"."stg_events"
+) where ts < prev_ts
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.367200 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.assert_every_item_has_one_po_create"
+[0m21:00:58.367200 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.assert_row_counts_match_published"
+[0m21:00:58.368201 [debug] [Thread-1 (]: On test.p2p_audit.assert_every_item_has_one_po_create: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.assert_every_item_has_one_po_create"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select case_id from "p2p"."main"."stg_events"
+where activity = 'Create Purchase Order Item'
+group by case_id having count(*) <> 1
+union all
+select case_id from "p2p"."main"."stg_cases"
+where case_id not in (select case_id from "p2p"."main"."stg_events" where activity = 'Create Purchase Order Item')
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.368201 [debug] [Thread-3 (]: On test.p2p_audit.assert_row_counts_match_published: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.assert_row_counts_match_published"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- BPI 2019 publishes 251,734 items and 1,595,923 events. Returns a row if we lost any.
+select 'items' as what, count(*) as n from "p2p"."main"."stg_cases" having count(*) <> 251734
+union all
+select 'events', count(*) from "p2p"."main"."stg_events" having count(*) <> 1595923
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.372522 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.377541 [debug] [Thread-3 (]: On test.p2p_audit.assert_row_counts_match_published: ROLLBACK
+[0m21:00:58.387031 [debug] [Thread-3 (]: On test.p2p_audit.assert_row_counts_match_published: Close
+[0m21:00:58.392051 [info ] [Thread-3 (]: 11 of 31 PASS assert_row_counts_match_published ................................ [[32mPASS[0m in 0.06s]
+[0m21:00:58.394050 [debug] [Thread-3 (]: Finished running node test.p2p_audit.assert_row_counts_match_published
+[0m21:00:58.397040 [debug] [Thread-3 (]: Began running node test.p2p_audit.not_null_stg_events_activity.2e57629fdb
+[0m21:00:58.400046 [info ] [Thread-3 (]: 12 of 31 START test not_null_stg_events_activity ............................... [RUN]
+[0m21:00:58.406587 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.assert_row_counts_match_published, now test.p2p_audit.not_null_stg_events_activity.2e57629fdb)
+[0m21:00:58.411589 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.not_null_stg_events_activity.2e57629fdb
+[0m21:00:58.437813 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_events_activity.2e57629fdb"
+[0m21:00:58.438817 [debug] [Thread-2 (]: SQL status: OK in 0.076 seconds
+[0m21:00:58.440818 [debug] [Thread-3 (]: Began executing node test.p2p_audit.not_null_stg_events_activity.2e57629fdb
+[0m21:00:58.445572 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_events_activity.2e57629fdb"
+[0m21:00:58.466109 [debug] [Thread-2 (]: On test.p2p_audit.unique_stg_cases_case_id.7f30147ef7: ROLLBACK
+[0m21:00:58.469118 [debug] [Thread-2 (]: On test.p2p_audit.unique_stg_cases_case_id.7f30147ef7: Close
+[0m21:00:58.475107 [info ] [Thread-2 (]: 8 of 31 PASS unique_stg_cases_case_id .......................................... [[32mPASS[0m in 0.16s]
+[0m21:00:58.484109 [debug] [Thread-2 (]: Finished running node test.p2p_audit.unique_stg_cases_case_id.7f30147ef7
+[0m21:00:58.488147 [debug] [Thread-2 (]: Began running node test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f
+[0m21:00:58.491109 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_activity.2e57629fdb"
+[0m21:00:58.494103 [info ] [Thread-2 (]: 13 of 31 START test not_null_stg_events_case_id ................................ [RUN]
+[0m21:00:58.499109 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_activity.2e57629fdb: BEGIN
+[0m21:00:58.503113 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.unique_stg_cases_case_id.7f30147ef7, now test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f)
+[0m21:00:58.506111 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:00:58.508112 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f
+[0m21:00:58.544762 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f"
+[0m21:00:58.547756 [debug] [Thread-3 (]: SQL status: OK in 0.041 seconds
+[0m21:00:58.553760 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_activity.2e57629fdb"
+[0m21:00:58.556191 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_activity.2e57629fdb: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_events_activity.2e57629fdb"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select activity
+from "p2p"."main"."stg_events"
+where activity is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.557204 [debug] [Thread-2 (]: Began executing node test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f
+[0m21:00:58.564417 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f"
+[0m21:00:58.567441 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f"
+[0m21:00:58.568439 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f: BEGIN
+[0m21:00:58.570446 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:00:58.573975 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m21:00:58.576477 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f"
+[0m21:00:58.577489 [debug] [Thread-3 (]: SQL status: OK in 0.021 seconds
+[0m21:00:58.578763 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select case_id
+from "p2p"."main"."stg_events"
+where case_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.581788 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_activity.2e57629fdb: ROLLBACK
+[0m21:00:58.585250 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_activity.2e57629fdb: Close
+[0m21:00:58.586622 [info ] [Thread-3 (]: 12 of 31 PASS not_null_stg_events_activity ..................................... [[32mPASS[0m in 0.18s]
+[0m21:00:58.589643 [debug] [Thread-3 (]: Finished running node test.p2p_audit.not_null_stg_events_activity.2e57629fdb
+[0m21:00:58.591651 [debug] [Thread-2 (]: SQL status: OK in 0.012 seconds
+[0m21:00:58.593649 [debug] [Thread-3 (]: Began running node test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7
+[0m21:00:58.595645 [info ] [Thread-3 (]: 14 of 31 START test not_null_stg_events_net_worth_eur .......................... [RUN]
+[0m21:00:58.596644 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_events_activity.2e57629fdb, now test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7)
+[0m21:00:58.598659 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7
+[0m21:00:58.604147 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f: ROLLBACK
+[0m21:00:58.627604 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7"
+[0m21:00:58.628600 [debug] [Thread-1 (]: SQL status: OK in 0.259 seconds
+[0m21:00:58.631021 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f: Close
+[0m21:00:58.634987 [debug] [Thread-1 (]: On test.p2p_audit.assert_every_item_has_one_po_create: ROLLBACK
+[0m21:00:58.635994 [info ] [Thread-2 (]: 13 of 31 PASS not_null_stg_events_case_id ...................................... [[32mPASS[0m in 0.13s]
+[0m21:00:58.636996 [debug] [Thread-2 (]: Finished running node test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f
+[0m21:00:58.637996 [debug] [Thread-2 (]: Began running node test.p2p_audit.not_null_stg_events_ts.6a813a6499
+[0m21:00:58.639000 [debug] [Thread-3 (]: Began executing node test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7
+[0m21:00:58.639997 [debug] [Thread-1 (]: On test.p2p_audit.assert_every_item_has_one_po_create: Close
+[0m21:00:58.642003 [info ] [Thread-2 (]: 15 of 31 START test not_null_stg_events_ts ..................................... [RUN]
+[0m21:00:58.647407 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7"
+[0m21:00:58.650915 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_events_case_id.a2eddfcb8f, now test.p2p_audit.not_null_stg_events_ts.6a813a6499)
+[0m21:00:58.652937 [info ] [Thread-1 (]: 10 of 31 PASS assert_every_item_has_one_po_create .............................. [[32mPASS[0m in 0.32s]
+[0m21:00:58.653933 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.not_null_stg_events_ts.6a813a6499
+[0m21:00:58.655346 [debug] [Thread-1 (]: Finished running node test.p2p_audit.assert_every_item_has_one_po_create
+[0m21:00:58.669965 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.not_null_stg_events_ts.6a813a6499"
+[0m21:00:58.671256 [debug] [Thread-1 (]: Began running node test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7
+[0m21:00:58.672257 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7"
+[0m21:00:58.673491 [info ] [Thread-1 (]: 16 of 31 START test relationships_stg_events_case_id__case_id__ref_stg_cases_ .. [RUN]
+[0m21:00:58.674633 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7: BEGIN
+[0m21:00:58.674633 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.p2p_audit.assert_every_item_has_one_po_create, now test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7)
+[0m21:00:58.676218 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:00:58.677271 [debug] [Thread-1 (]: Began compiling node test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7
+[0m21:00:58.677271 [debug] [Thread-2 (]: Began executing node test.p2p_audit.not_null_stg_events_ts.6a813a6499
+[0m21:00:58.678404 [debug] [Thread-4 (]: SQL status: OK in 0.310 seconds
+[0m21:00:58.693074 [debug] [Thread-1 (]: Writing injected SQL for node "test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7"
+[0m21:00:58.694179 [debug] [Thread-3 (]: SQL status: OK in 0.018 seconds
+[0m21:00:58.696344 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.not_null_stg_events_ts.6a813a6499"
+[0m21:00:58.697587 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7"
+[0m21:00:58.698095 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select net_worth_eur
+from "p2p"."main"."stg_events"
+where net_worth_eur is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.699105 [debug] [Thread-1 (]: Began executing node test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7
+[0m21:00:58.702104 [debug] [Thread-1 (]: Writing runtime sql for node "test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7"
+[0m21:00:58.703794 [debug] [Thread-4 (]: On test.p2p_audit.assert_events_chronological_per_item: ROLLBACK
+[0m21:00:58.703794 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_ts.6a813a6499"
+[0m21:00:58.704815 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m21:00:58.704815 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_ts.6a813a6499: BEGIN
+[0m21:00:58.706093 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:00:58.707145 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7"
+[0m21:00:58.707145 [debug] [Thread-4 (]: On test.p2p_audit.assert_events_chronological_per_item: Close
+[0m21:00:58.709141 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7: ROLLBACK
+[0m21:00:58.710142 [debug] [Thread-1 (]: On test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7: BEGIN
+[0m21:00:58.710142 [debug] [Thread-2 (]: SQL status: OK in 0.005 seconds
+[0m21:00:58.711490 [info ] [Thread-4 (]: 9 of 31 PASS assert_events_chronological_per_item .............................. [[32mPASS[0m in 0.38s]
+[0m21:00:58.712490 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:00:58.712490 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_stg_events_ts.6a813a6499"
+[0m21:00:58.712490 [debug] [Thread-3 (]: On test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7: Close
+[0m21:00:58.713984 [debug] [Thread-4 (]: Finished running node test.p2p_audit.assert_events_chronological_per_item
+[0m21:00:58.714998 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_ts.6a813a6499: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_stg_events_ts.6a813a6499"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select ts
+from "p2p"."main"."stg_events"
+where ts is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.716192 [info ] [Thread-3 (]: 14 of 31 PASS not_null_stg_events_net_worth_eur ................................ [[32mPASS[0m in 0.12s]
+[0m21:00:58.716192 [debug] [Thread-4 (]: Began running node test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947
+[0m21:00:58.717188 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m21:00:58.717188 [debug] [Thread-3 (]: Finished running node test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7
+[0m21:00:58.717188 [info ] [Thread-4 (]: 17 of 31 START test not_null_dim_item_category_item_category ................... [RUN]
+[0m21:00:58.718554 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7"
+[0m21:00:58.719553 [debug] [Thread-3 (]: Began running node test.p2p_audit.unique_dim_item_category_item_category.738b40c28b
+[0m21:00:58.719553 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.p2p_audit.assert_events_chronological_per_item, now test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947)
+[0m21:00:58.720552 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.720552 [debug] [Thread-1 (]: On test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select case_id as from_field
+    from "p2p"."main"."stg_events"
+    where case_id is not null
+),
+
+parent as (
+    select case_id as to_field
+    from "p2p"."main"."stg_cases"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.721563 [info ] [Thread-3 (]: 18 of 31 START test unique_dim_item_category_item_category ..................... [RUN]
+[0m21:00:58.721563 [debug] [Thread-4 (]: Began compiling node test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947
+[0m21:00:58.723672 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_ts.6a813a6499: ROLLBACK
+[0m21:00:58.723672 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_events_net_worth_eur.1e239e89e7, now test.p2p_audit.unique_dim_item_category_item_category.738b40c28b)
+[0m21:00:58.734913 [debug] [Thread-4 (]: Writing injected SQL for node "test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947"
+[0m21:00:58.735913 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.unique_dim_item_category_item_category.738b40c28b
+[0m21:00:58.744910 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.unique_dim_item_category_item_category.738b40c28b"
+[0m21:00:58.745911 [debug] [Thread-2 (]: On test.p2p_audit.not_null_stg_events_ts.6a813a6499: Close
+[0m21:00:58.749169 [debug] [Thread-4 (]: Began executing node test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947
+[0m21:00:58.751169 [info ] [Thread-2 (]: 15 of 31 PASS not_null_stg_events_ts ........................................... [[32mPASS[0m in 0.10s]
+[0m21:00:58.754187 [debug] [Thread-4 (]: Writing runtime sql for node "test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947"
+[0m21:00:58.756210 [debug] [Thread-2 (]: Finished running node test.p2p_audit.not_null_stg_events_ts.6a813a6499
+[0m21:00:58.757208 [debug] [Thread-3 (]: Began executing node test.p2p_audit.unique_dim_item_category_item_category.738b40c28b
+[0m21:00:58.759709 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.unique_dim_item_category_item_category.738b40c28b"
+[0m21:00:58.760712 [debug] [Thread-1 (]: SQL status: OK in 0.038 seconds
+[0m21:00:58.761758 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947"
+[0m21:00:58.764163 [debug] [Thread-1 (]: On test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7: ROLLBACK
+[0m21:00:58.765161 [debug] [Thread-4 (]: On test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947: BEGIN
+[0m21:00:58.765161 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m21:00:58.766503 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.unique_dim_item_category_item_category.738b40c28b"
+[0m21:00:58.766503 [debug] [Thread-3 (]: On test.p2p_audit.unique_dim_item_category_item_category.738b40c28b: BEGIN
+[0m21:00:58.767503 [debug] [Thread-1 (]: On test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7: Close
+[0m21:00:58.767503 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:00:58.768502 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.769660 [info ] [Thread-1 (]: 16 of 31 PASS relationships_stg_events_case_id__case_id__ref_stg_cases_ ........ [[32mPASS[0m in 0.10s]
+[0m21:00:58.769660 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947"
+[0m21:00:58.770660 [debug] [Thread-1 (]: Finished running node test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7
+[0m21:00:58.771664 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m21:00:58.771664 [debug] [Thread-4 (]: On test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select item_category
+from "p2p"."main"."dim_item_category"
+where item_category is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.772694 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.unique_dim_item_category_item_category.738b40c28b"
+[0m21:00:58.774010 [debug] [Thread-2 (]: Began running node model.p2p_audit.fct_item
+[0m21:00:58.774010 [debug] [Thread-3 (]: On test.p2p_audit.unique_dim_item_category_item_category.738b40c28b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.unique_dim_item_category_item_category.738b40c28b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    item_category as unique_field,
+    count(*) as n_records
+
+from "p2p"."main"."dim_item_category"
+where item_category is not null
+group by item_category
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:00:58.775483 [info ] [Thread-2 (]: 19 of 31 START sql table model main.fct_item ................................... [RUN]
+[0m21:00:58.775483 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_stg_events_ts.6a813a6499, now model.p2p_audit.fct_item)
+[0m21:00:58.776483 [debug] [Thread-2 (]: Began compiling node model.p2p_audit.fct_item
+[0m21:00:58.777483 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:00:58.780996 [debug] [Thread-2 (]: Writing injected SQL for node "model.p2p_audit.fct_item"
+[0m21:00:58.782006 [debug] [Thread-3 (]: SQL status: OK in 0.006 seconds
+[0m21:00:58.783006 [debug] [Thread-4 (]: On test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947: ROLLBACK
+[0m21:00:58.785593 [debug] [Thread-3 (]: On test.p2p_audit.unique_dim_item_category_item_category.738b40c28b: ROLLBACK
+[0m21:00:58.785593 [debug] [Thread-2 (]: Began executing node model.p2p_audit.fct_item
+[0m21:00:58.790541 [debug] [Thread-2 (]: Writing runtime sql for node "model.p2p_audit.fct_item"
+[0m21:00:58.790541 [debug] [Thread-3 (]: On test.p2p_audit.unique_dim_item_category_item_category.738b40c28b: Close
+[0m21:00:58.791540 [debug] [Thread-4 (]: On test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947: Close
+[0m21:00:58.792715 [info ] [Thread-3 (]: 18 of 31 PASS unique_dim_item_category_item_category ........................... [[32mPASS[0m in 0.07s]
+[0m21:00:58.792715 [info ] [Thread-4 (]: 17 of 31 PASS not_null_dim_item_category_item_category ......................... [[32mPASS[0m in 0.07s]
+[0m21:00:58.792715 [debug] [Thread-3 (]: Finished running node test.p2p_audit.unique_dim_item_category_item_category.738b40c28b
+[0m21:00:58.794158 [debug] [Thread-4 (]: Finished running node test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947
+[0m21:00:58.794158 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:00:58.795427 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: BEGIN
+[0m21:00:58.795427 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:00:58.797201 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:00:58.797201 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:00:58.797201 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item"} */
+
+    
+
+    create  table
+      "p2p"."main"."fct_item__dbt_tmp"
+  
+    
+    as (
+      -- One row per PO item with the facts the control tests need.
+-- All ordering uses `seq`, the position in the event log (the log is chronological per item;
+-- a dbt test asserts this).
+with e as (
+    select * from "p2p"."main"."stg_events"
+),
+agg as (
+    select
+        case_id,
+        min(ts)  filter (where activity = 'Create Purchase Order Item')   as po_create_ts,
+        min(seq) filter (where activity = 'Create Purchase Order Item')   as po_create_seq,
+        min(ts)  filter (where activity = 'Vendor creates invoice')       as first_vendor_invoice_ts,
+        min(ts)  filter (where activity = 'Record Goods Receipt')         as first_gr_ts,
+        min(seq) filter (where activity = 'Record Goods Receipt')         as first_gr_seq,
+        min(ts)  filter (where activity = 'Record Invoice Receipt')       as first_ir_ts,
+        min(seq) filter (where activity = 'Record Invoice Receipt')       as first_ir_seq,
+        min(ts)  filter (where activity = 'Clear Invoice')                as first_clear_ts,
+        max(ts)  filter (where activity = 'Clear Invoice')                as last_clear_ts,
+        count(*) filter (where activity = 'Record Goods Receipt')         as n_gr,
+        count(*) filter (where activity = 'Cancel Goods Receipt')         as n_gr_cancel,
+        count(*) filter (where activity = 'Record Invoice Receipt')       as n_ir,
+        count(*) filter (where activity = 'Cancel Invoice Receipt')       as n_ir_cancel,
+        count(*) filter (where activity = 'Clear Invoice')                as n_clear,
+        count(*) filter (where activity = 'Change Price')                 as n_change_price,
+        count(*) filter (where activity = 'Change Quantity')              as n_change_qty,
+        count(*) filter (where activity = 'Delete Purchase Order Item')   as n_deleted,
+        count(*)                                                          as n_events,
+        bool_or(bad_timestamp)                                            as has_bad_timestamp,
+        min(net_worth_eur)                                                as min_value_eur,
+        max(net_worth_eur)                                                as max_value_eur,
+        arg_min(net_worth_eur, seq) filter (where activity = 'Create Purchase Order Item') as po_value_eur,
+        arg_max(net_worth_eur, seq)                                       as final_value_eur,
+        arg_min(net_worth_eur, seq) filter (where activity = 'Record Invoice Receipt')     as value_at_first_ir_eur,
+        -- people (human users only: 'NONE' and batch_xx are not people)
+        list_distinct(list(user_name) filter (where activity = 'Create Purchase Order Item' and user_type = 'human')) as po_users,
+        list_distinct(list(user_name) filter (where activity = 'Record Goods Receipt'       and user_type = 'human')) as gr_users,
+        list_distinct(list(user_name) filter (where activity = 'Record Invoice Receipt'     and user_type = 'human')) as ir_users,
+        list_distinct(list(user_name) filter (where activity = 'Clear Invoice'              and user_type = 'human')) as clear_users
+    from e
+    group by case_id
+),
+post_commit as (
+    -- price / quantity changes that happen after the first goods or invoice receipt
+    select
+        e.case_id,
+        count(*) filter (where e.activity = 'Change Price')    as n_price_chg_after_commit,
+        count(*) filter (where e.activity = 'Change Quantity') as n_qty_chg_after_commit
+    from e
+    join agg a using (case_id)
+    where e.activity in ('Change Price', 'Change Quantity')
+      and e.seq > least(coalesce(a.first_gr_seq, 1000000), coalesce(a.first_ir_seq, 1000000))
+    group by e.case_id
+)
+select
+    c.*,
+    a.* exclude (case_id),
+    coalesce(p.n_price_chg_after_commit, 0) as n_price_chg_after_commit,
+    coalesce(p.n_qty_chg_after_commit, 0)   as n_qty_chg_after_commit,
+    (a.n_gr - a.n_gr_cancel)                as net_gr_count,
+    (a.n_ir - a.n_ir_cancel)                as net_ir_count
+from "p2p"."main"."stg_cases" c
+join agg a using (case_id)
+left join post_commit p using (case_id)
+    );
+    
+  
+[0m21:01:00.343612 [debug] [Thread-2 (]: SQL status: OK in 1.545 seconds
+[0m21:01:00.346613 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:01:00.347615 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'p2p'
+      AND schema_name = 'main'
+      AND table_name = 'fct_item'
+  
+[0m21:01:00.349614 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:01:00.353647 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:01:00.353647 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item"} */
+alter table "p2p"."main"."fct_item" rename to "fct_item__dbt_backup"
+[0m21:01:00.354647 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:01:00.357652 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:01:00.357652 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item"} */
+alter table "p2p"."main"."fct_item__dbt_tmp" rename to "fct_item"
+[0m21:01:00.358646 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:01:00.360648 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: COMMIT
+[0m21:01:00.361734 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:01:00.361734 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: COMMIT
+[0m21:01:00.387367 [debug] [Thread-2 (]: SQL status: OK in 0.025 seconds
+[0m21:01:00.389369 [debug] [Thread-2 (]: Using duckdb connection "model.p2p_audit.fct_item"
+[0m21:01:00.389369 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item"} */
+
+      drop table if exists "p2p"."main"."fct_item__dbt_backup" cascade
+    
+[0m21:01:00.392366 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m21:01:00.394466 [debug] [Thread-2 (]: On model.p2p_audit.fct_item: Close
+[0m21:01:00.395806 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB80C3B0>]}
+[0m21:01:00.396809 [info ] [Thread-2 (]: 19 of 31 OK created sql table model main.fct_item .............................. [[32mOK[0m in 1.62s]
+[0m21:01:00.397807 [debug] [Thread-2 (]: Finished running node model.p2p_audit.fct_item
+[0m21:01:00.397807 [debug] [Thread-1 (]: Began running node test.p2p_audit.not_null_fct_item_case_id.93b62ecf13
+[0m21:01:00.397807 [debug] [Thread-3 (]: Began running node test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7
+[0m21:01:00.399310 [debug] [Thread-4 (]: Began running node test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd
+[0m21:01:00.399310 [info ] [Thread-1 (]: 20 of 31 START test not_null_fct_item_case_id .................................. [RUN]
+[0m21:01:00.400311 [debug] [Thread-2 (]: Began running node test.p2p_audit.unique_fct_item_case_id.56a4704a71
+[0m21:01:00.400311 [info ] [Thread-3 (]: 21 of 31 START test not_null_fct_item_po_create_ts ............................. [RUN]
+[0m21:01:00.401310 [info ] [Thread-4 (]: 22 of 31 START test not_null_fct_item_po_value_eur ............................. [RUN]
+[0m21:01:00.401310 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.p2p_audit.relationships_stg_events_case_id__case_id__ref_stg_cases_.da788807c7, now test.p2p_audit.not_null_fct_item_case_id.93b62ecf13)
+[0m21:01:00.402420 [info ] [Thread-2 (]: 23 of 31 START test unique_fct_item_case_id .................................... [RUN]
+[0m21:01:00.402420 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.unique_dim_item_category_item_category.738b40c28b, now test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7)
+[0m21:01:00.403523 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_dim_item_category_item_category.8ac7be8947, now test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd)
+[0m21:01:00.403523 [debug] [Thread-1 (]: Began compiling node test.p2p_audit.not_null_fct_item_case_id.93b62ecf13
+[0m21:01:00.404666 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.p2p_audit.fct_item, now test.p2p_audit.unique_fct_item_case_id.56a4704a71)
+[0m21:01:00.404666 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7
+[0m21:01:00.404666 [debug] [Thread-4 (]: Began compiling node test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd
+[0m21:01:00.415316 [debug] [Thread-1 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_item_case_id.93b62ecf13"
+[0m21:01:00.415316 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.unique_fct_item_case_id.56a4704a71
+[0m21:01:00.423315 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7"
+[0m21:01:00.431022 [debug] [Thread-4 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd"
+[0m21:01:00.439482 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.unique_fct_item_case_id.56a4704a71"
+[0m21:01:00.440482 [debug] [Thread-1 (]: Began executing node test.p2p_audit.not_null_fct_item_case_id.93b62ecf13
+[0m21:01:00.442963 [debug] [Thread-1 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_item_case_id.93b62ecf13"
+[0m21:01:00.444466 [debug] [Thread-4 (]: Began executing node test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd
+[0m21:01:00.444466 [debug] [Thread-3 (]: Began executing node test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7
+[0m21:01:00.444466 [debug] [Thread-2 (]: Began executing node test.p2p_audit.unique_fct_item_case_id.56a4704a71
+[0m21:01:00.447729 [debug] [Thread-4 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd"
+[0m21:01:00.449736 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7"
+[0m21:01:00.451905 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.unique_fct_item_case_id.56a4704a71"
+[0m21:01:00.452909 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_case_id.93b62ecf13"
+[0m21:01:00.453905 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_case_id.93b62ecf13: BEGIN
+[0m21:01:00.454904 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:01:00.455907 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7"
+[0m21:01:00.455907 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd"
+[0m21:01:00.457016 [debug] [Thread-3 (]: On test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7: BEGIN
+[0m21:01:00.457016 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.458018 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.unique_fct_item_case_id.56a4704a71"
+[0m21:01:00.458018 [debug] [Thread-4 (]: On test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd: BEGIN
+[0m21:01:00.459290 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:01:00.459290 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_case_id.93b62ecf13"
+[0m21:01:00.460412 [debug] [Thread-2 (]: On test.p2p_audit.unique_fct_item_case_id.56a4704a71: BEGIN
+[0m21:01:00.460412 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m21:01:00.461592 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_case_id.93b62ecf13: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_item_case_id.93b62ecf13"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select case_id
+from "p2p"."main"."fct_item"
+where case_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:00.461592 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:01:00.462617 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.463745 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7"
+[0m21:01:00.463745 [debug] [Thread-3 (]: On test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select po_create_ts
+from "p2p"."main"."fct_item"
+where po_create_ts is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:00.464746 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.465746 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.unique_fct_item_case_id.56a4704a71"
+[0m21:01:00.465746 [debug] [Thread-2 (]: On test.p2p_audit.unique_fct_item_case_id.56a4704a71: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.unique_fct_item_case_id.56a4704a71"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    case_id as unique_field,
+    count(*) as n_records
+
+from "p2p"."main"."fct_item"
+where case_id is not null
+group by case_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:00.465746 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.467086 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m21:01:00.467086 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m21:01:00.469454 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_case_id.93b62ecf13: ROLLBACK
+[0m21:01:00.471419 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd"
+[0m21:01:00.473428 [debug] [Thread-3 (]: On test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7: ROLLBACK
+[0m21:01:00.474427 [debug] [Thread-4 (]: On test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select po_value_eur
+from "p2p"."main"."fct_item"
+where po_value_eur is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:00.475428 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_case_id.93b62ecf13: Close
+[0m21:01:00.476429 [info ] [Thread-1 (]: 20 of 31 PASS not_null_fct_item_case_id ........................................ [[32mPASS[0m in 0.08s]
+[0m21:01:00.477427 [debug] [Thread-1 (]: Finished running node test.p2p_audit.not_null_fct_item_case_id.93b62ecf13
+[0m21:01:00.478429 [debug] [Thread-3 (]: On test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7: Close
+[0m21:01:00.479428 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.480429 [info ] [Thread-3 (]: 21 of 31 PASS not_null_fct_item_po_create_ts ................................... [[32mPASS[0m in 0.08s]
+[0m21:01:00.482429 [debug] [Thread-3 (]: Finished running node test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7
+[0m21:01:00.484434 [debug] [Thread-4 (]: On test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd: ROLLBACK
+[0m21:01:00.490576 [debug] [Thread-4 (]: On test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd: Close
+[0m21:01:00.492572 [info ] [Thread-4 (]: 22 of 31 PASS not_null_fct_item_po_value_eur ................................... [[32mPASS[0m in 0.09s]
+[0m21:01:00.492572 [debug] [Thread-2 (]: SQL status: OK in 0.026 seconds
+[0m21:01:00.493573 [debug] [Thread-4 (]: Finished running node test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd
+[0m21:01:00.496035 [debug] [Thread-2 (]: On test.p2p_audit.unique_fct_item_case_id.56a4704a71: ROLLBACK
+[0m21:01:00.497036 [debug] [Thread-2 (]: On test.p2p_audit.unique_fct_item_case_id.56a4704a71: Close
+[0m21:01:00.498036 [info ] [Thread-2 (]: 23 of 31 PASS unique_fct_item_case_id .......................................... [[32mPASS[0m in 0.09s]
+[0m21:01:00.499038 [debug] [Thread-2 (]: Finished running node test.p2p_audit.unique_fct_item_case_id.56a4704a71
+[0m21:01:00.500036 [debug] [Thread-1 (]: Began running node model.p2p_audit.fct_dup_payment_candidates
+[0m21:01:00.500036 [debug] [Thread-3 (]: Began running node model.p2p_audit.fct_grir_snapshot
+[0m21:01:00.501058 [info ] [Thread-1 (]: 24 of 31 START sql table model main.fct_dup_payment_candidates ................. [RUN]
+[0m21:01:00.502562 [debug] [Thread-4 (]: Began running node model.p2p_audit.fct_item_controls
+[0m21:01:00.502562 [info ] [Thread-3 (]: 25 of 31 START sql table model main.fct_grir_snapshot .......................... [RUN]
+[0m21:01:00.503703 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_fct_item_case_id.93b62ecf13, now model.p2p_audit.fct_dup_payment_candidates)
+[0m21:01:00.504209 [info ] [Thread-4 (]: 26 of 31 START sql table model main.fct_item_controls .......................... [RUN]
+[0m21:01:00.505219 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_fct_item_po_create_ts.fa15ed5aa7, now model.p2p_audit.fct_grir_snapshot)
+[0m21:01:00.505219 [debug] [Thread-1 (]: Began compiling node model.p2p_audit.fct_dup_payment_candidates
+[0m21:01:00.506217 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_fct_item_po_value_eur.de617749dd, now model.p2p_audit.fct_item_controls)
+[0m21:01:00.506217 [debug] [Thread-3 (]: Began compiling node model.p2p_audit.fct_grir_snapshot
+[0m21:01:00.509215 [debug] [Thread-1 (]: Writing injected SQL for node "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:00.510315 [debug] [Thread-4 (]: Began compiling node model.p2p_audit.fct_item_controls
+[0m21:01:00.512328 [debug] [Thread-3 (]: Writing injected SQL for node "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:00.515329 [debug] [Thread-4 (]: Writing injected SQL for node "model.p2p_audit.fct_item_controls"
+[0m21:01:00.517479 [debug] [Thread-1 (]: Began executing node model.p2p_audit.fct_dup_payment_candidates
+[0m21:01:00.521020 [debug] [Thread-1 (]: Writing runtime sql for node "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:00.522017 [debug] [Thread-4 (]: Began executing node model.p2p_audit.fct_item_controls
+[0m21:01:00.525600 [debug] [Thread-4 (]: Writing runtime sql for node "model.p2p_audit.fct_item_controls"
+[0m21:01:00.526602 [debug] [Thread-3 (]: Began executing node model.p2p_audit.fct_grir_snapshot
+[0m21:01:00.530870 [debug] [Thread-3 (]: Writing runtime sql for node "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:00.531870 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:00.533153 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: BEGIN
+[0m21:01:00.533153 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:00.533153 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:01:00.534417 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: BEGIN
+[0m21:01:00.534417 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m21:01:00.535673 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:00.535673 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: BEGIN
+[0m21:01:00.536742 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m21:01:00.536742 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.536742 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:01:00.537983 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:00.538983 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:00.538983 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item_controls"} */
+
+    
+
+    create  table
+      "p2p"."main"."fct_item_controls__dbt_tmp"
+  
+    
+    as (
+      -- One row per PO item, one boolean per control test, plus the exposure (EUR).
+-- Exposure = the item's net value. The log carries no separate invoice amount (see README limits).
+select
+    case_id, vendor, vendor_name, company, item_category, spend_area,
+    coalesce(po_value_eur, final_value_eur) as value_eur,
+    (n_clear > 0)                           as has_payment,
+
+    -- C1: payment of an item that needs a goods receipt, with no net goods receipt on file
+    (item_category in ('3-way match, invoice after GR', '3-way match, invoice before GR')
+        and n_clear > 0 and net_gr_count <= 0)                                   as c01_cleared_without_gr,
+
+    -- C1b: in the GR-based category the invoice must follow the goods receipt
+    (item_category = '3-way match, invoice after GR'
+        and first_ir_seq is not null
+        and (first_gr_seq is null or first_ir_seq < first_gr_seq))               as c01b_invoice_before_gr_in_gr_based,
+
+    -- C2: item value differs when the first invoice is booked vs when the PO was created
+    (value_at_first_ir_eur is not null and po_value_eur is not null
+        and value_at_first_ir_eur <> po_value_eur)                               as c02_value_differs_at_invoice,
+
+    -- C2b: item value changed at any point after PO creation
+    (max_value_eur <> min_value_eur)                                             as c02b_value_changed_any_time,
+
+    -- C3: vendor invoice dated more than one day before the PO was created (after-the-fact PO)
+    (first_vendor_invoice_ts is not null and po_create_ts is not null
+        and first_vendor_invoice_ts < po_create_ts - interval 1 day)             as c03_after_the_fact_po,
+
+    -- C3b: invoice booked in the system before the PO exists
+    (first_ir_seq is not null and po_create_seq is not null
+        and first_ir_seq < po_create_seq)                                        as c03b_invoice_booked_before_po,
+
+    -- C4: price or quantity changed after goods or invoice receipt was already booked
+    (n_price_chg_after_commit > 0)                                               as c04a_price_change_after_receipt,
+    (n_qty_chg_after_commit > 0)                                                 as c04b_qty_change_after_receipt,
+
+    -- C5: segregation of duties (human users only)
+    (len(list_intersect(po_users, ir_users)) > 0)                                as c05a_same_user_po_and_invoice,
+    (len(list_intersect(gr_users, ir_users)) > 0)                                as c05b_same_user_gr_and_invoice,
+    (len(list_intersect(po_users, gr_users)) > 0)                                as c05c_same_user_po_and_gr,
+    -- C5d: the person who booked the invoice also cleared (paid) it
+    (len(list_intersect(ir_users, clear_users)) > 0)                             as c05d_same_user_invoice_and_payment
+    ,
+    -- Applicable population for each test (the denominator of its exception rate)
+    (item_category in ('3-way match, invoice after GR', '3-way match, invoice before GR') and n_clear > 0) as app_c01,
+    (item_category = '3-way match, invoice after GR' and n_ir > 0) as app_c01b,
+    (n_ir > 0)                                                                   as app_c02,
+    (first_vendor_invoice_ts is not null)                                        as app_c03,
+    (n_ir > 0)                                                                   as app_c03b,
+    (n_gr > 0 or n_ir > 0)                                                       as app_c04,
+    (len(po_users) > 0 and len(ir_users) > 0)                                    as app_c05a,
+    (len(gr_users) > 0 and len(ir_users) > 0)                                    as app_c05b,
+    (len(po_users) > 0 and len(gr_users) > 0)                                    as app_c05c,
+    (len(ir_users) > 0 and len(clear_users) > 0)                                 as app_c05d
+from "p2p"."main"."fct_item"
+    );
+    
+  
+[0m21:01:00.539983 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_dup_payment_candidates"} */
+
+    
+
+    create  table
+      "p2p"."main"."fct_dup_payment_candidates__dbt_tmp"
+  
+    
+    as (
+      -- Candidate duplicate payments: same vendor, same item value, cleared within N days of each
+-- other, on DIFFERENT purchasing documents. These are candidates for review, not confirmed
+-- duplicates (equal values can be legitimate repeat orders). days_apart = 0 mostly means one
+-- payment run clearing several POs together; the analysis keeps only days_apart >= 1.
+with pay as (
+    select case_id, purchasing_document, vendor, first_clear_ts,
+           coalesce(po_value_eur, final_value_eur) as value_eur
+    from "p2p"."main"."fct_item"
+    where first_clear_ts is not null
+      and coalesce(po_value_eur, final_value_eur) > 0
+      and not has_bad_timestamp
+)
+select
+    a.case_id, a.purchasing_document, a.vendor, a.value_eur, a.first_clear_ts,
+    b.case_id as matched_case_id, b.purchasing_document as matched_document,
+    b.first_clear_ts as matched_clear_ts,
+    abs(date_diff('day', a.first_clear_ts, b.first_clear_ts)) as days_apart
+from pay a
+join pay b
+  on a.vendor = b.vendor
+ and a.value_eur = b.value_eur
+ and a.purchasing_document <> b.purchasing_document
+ and (a.first_clear_ts, a.case_id) > (b.first_clear_ts, b.case_id)   -- each pair once
+ and abs(date_diff('day', a.first_clear_ts, b.first_clear_ts)) <= 7
+    );
+    
+  
+[0m21:01:00.540985 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:01:00.540985 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:00.542014 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_grir_snapshot"} */
+
+    
+
+    create  table
+      "p2p"."main"."fct_grir_snapshot__dbt_tmp"
+  
+    
+    as (
+      -- Goods received, not invoiced (GR/IR) at each month end of 2018.
+-- An item is in the accrual at date T if, using only events on or before the end of day T:
+--   * it needs a goods receipt (3-way categories),
+--   * it has a net goods receipt (receipts minus cancellations) > 0,
+--   * no invoice receipt is booked yet (net of cancellations), and it is not deleted.
+-- Amount = the item's net value: an UPPER-BOUND proxy, because partial deliveries cannot be
+-- valued (the log has no quantities). Age = days since the first goods receipt.
+with periods as (
+    select cast(last_day(d) as date) as period_end
+    from generate_series(date '2018-01-01', date '2018-12-31', interval 1 month) t(d)
+),
+ev as (
+    select e.case_id, e.activity, e.ts
+    from "p2p"."main"."stg_events" e
+    where e.activity in ('Record Goods Receipt', 'Cancel Goods Receipt',
+                         'Record Invoice Receipt', 'Cancel Invoice Receipt',
+                         'Delete Purchase Order Item')
+      and not e.bad_timestamp
+),
+per_item as (
+    select
+        p.period_end, ev.case_id,
+        count(*) filter (where activity = 'Record Goods Receipt')       as gr,
+        count(*) filter (where activity = 'Cancel Goods Receipt')       as gr_c,
+        count(*) filter (where activity = 'Record Invoice Receipt')     as ir,
+        count(*) filter (where activity = 'Cancel Invoice Receipt')     as ir_c,
+        count(*) filter (where activity = 'Delete Purchase Order Item') as del,
+        min(ts)  filter (where activity = 'Record Goods Receipt')       as first_gr_ts
+    from periods p
+    join ev on ev.ts < p.period_end + interval 1 day
+    group by p.period_end, ev.case_id
+)
+select
+    pi.period_end, pi.case_id, i.vendor, i.item_category,
+    coalesce(i.po_value_eur, i.final_value_eur) as value_eur,
+    pi.first_gr_ts,
+    date_diff('day', cast(pi.first_gr_ts as date), pi.period_end) as age_days
+from per_item pi
+join "p2p"."main"."fct_item" i using (case_id)
+where i.item_category in ('3-way match, invoice after GR', '3-way match, invoice before GR')
+  and pi.gr - pi.gr_c > 0
+  and pi.ir - pi.ir_c <= 0
+  and pi.del = 0
+    );
+    
+  
+[0m21:01:01.511155 [debug] [Thread-3 (]: SQL status: OK in 0.968 seconds
+[0m21:01:01.512666 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:01.513668 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_grir_snapshot"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'p2p'
+      AND schema_name = 'main'
+      AND table_name = 'fct_grir_snapshot'
+  
+[0m21:01:01.516674 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m21:01:01.519668 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:01.520667 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_grir_snapshot"} */
+alter table "p2p"."main"."fct_grir_snapshot" rename to "fct_grir_snapshot__dbt_backup"
+[0m21:01:01.521669 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.524667 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:01.525668 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_grir_snapshot"} */
+alter table "p2p"."main"."fct_grir_snapshot__dbt_tmp" rename to "fct_grir_snapshot"
+[0m21:01:01.526667 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.530669 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: COMMIT
+[0m21:01:01.531669 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:01.532779 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: COMMIT
+[0m21:01:01.541144 [debug] [Thread-3 (]: SQL status: OK in 0.008 seconds
+[0m21:01:01.544146 [debug] [Thread-3 (]: Using duckdb connection "model.p2p_audit.fct_grir_snapshot"
+[0m21:01:01.545145 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_grir_snapshot"} */
+
+      drop table if exists "p2p"."main"."fct_grir_snapshot__dbt_backup" cascade
+    
+[0m21:01:01.547651 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m21:01:01.549659 [debug] [Thread-3 (]: On model.p2p_audit.fct_grir_snapshot: Close
+[0m21:01:01.550659 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EBDCF050>]}
+[0m21:01:01.551659 [info ] [Thread-3 (]: 25 of 31 OK created sql table model main.fct_grir_snapshot ..................... [[32mOK[0m in 1.05s]
+[0m21:01:01.552658 [debug] [Thread-3 (]: Finished running node model.p2p_audit.fct_grir_snapshot
+[0m21:01:01.552658 [debug] [Thread-2 (]: Began running node test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9
+[0m21:01:01.553658 [info ] [Thread-2 (]: 27 of 31 START test not_null_fct_grir_snapshot_value_eur ....................... [RUN]
+[0m21:01:01.553658 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.unique_fct_item_case_id.56a4704a71, now test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9)
+[0m21:01:01.554658 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9
+[0m21:01:01.563664 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9"
+[0m21:01:01.565663 [debug] [Thread-2 (]: Began executing node test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9
+[0m21:01:01.567662 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9"
+[0m21:01:01.569662 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9"
+[0m21:01:01.570665 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9: BEGIN
+[0m21:01:01.570665 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:01:01.572663 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.573669 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9"
+[0m21:01:01.574178 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select value_eur
+from "p2p"."main"."fct_grir_snapshot"
+where value_eur is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:01.575682 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.577688 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9: ROLLBACK
+[0m21:01:01.578689 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9: Close
+[0m21:01:01.579689 [info ] [Thread-2 (]: 27 of 31 PASS not_null_fct_grir_snapshot_value_eur ............................. [[32mPASS[0m in 0.03s]
+[0m21:01:01.580689 [debug] [Thread-2 (]: Finished running node test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9
+[0m21:01:01.635039 [debug] [Thread-1 (]: SQL status: OK in 1.094 seconds
+[0m21:01:01.637644 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:01.638644 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_dup_payment_candidates"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'p2p'
+      AND schema_name = 'main'
+      AND table_name = 'fct_dup_payment_candidates'
+  
+[0m21:01:01.642780 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.642780 [debug] [Thread-4 (]: SQL status: OK in 1.102 seconds
+[0m21:01:01.646790 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:01.648299 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:01.649308 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_dup_payment_candidates"} */
+alter table "p2p"."main"."fct_dup_payment_candidates" rename to "fct_dup_payment_candidates__dbt_backup"
+[0m21:01:01.649308 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item_controls"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'p2p'
+      AND schema_name = 'main'
+      AND table_name = 'fct_item_controls'
+  
+[0m21:01:01.650307 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.653402 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:01.653402 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m21:01:01.654400 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_dup_payment_candidates"} */
+alter table "p2p"."main"."fct_dup_payment_candidates__dbt_tmp" rename to "fct_dup_payment_candidates"
+[0m21:01:01.657409 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:01.657409 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item_controls"} */
+alter table "p2p"."main"."fct_item_controls" rename to "fct_item_controls__dbt_backup"
+[0m21:01:01.659479 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m21:01:01.659479 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m21:01:01.661505 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:01.663718 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: COMMIT
+[0m21:01:01.664718 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item_controls"} */
+alter table "p2p"."main"."fct_item_controls__dbt_tmp" rename to "fct_item_controls"
+[0m21:01:01.664718 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:01.666225 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: COMMIT
+[0m21:01:01.667273 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m21:01:01.669317 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: COMMIT
+[0m21:01:01.670316 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:01.670316 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: COMMIT
+[0m21:01:01.672344 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m21:01:01.675712 [debug] [Thread-1 (]: Using duckdb connection "model.p2p_audit.fct_dup_payment_candidates"
+[0m21:01:01.676726 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_dup_payment_candidates"} */
+
+      drop table if exists "p2p"."main"."fct_dup_payment_candidates__dbt_backup" cascade
+    
+[0m21:01:01.677728 [debug] [Thread-4 (]: SQL status: OK in 0.007 seconds
+[0m21:01:01.679724 [debug] [Thread-4 (]: Using duckdb connection "model.p2p_audit.fct_item_controls"
+[0m21:01:01.680724 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "model.p2p_audit.fct_item_controls"} */
+
+      drop table if exists "p2p"."main"."fct_item_controls__dbt_backup" cascade
+    
+[0m21:01:01.681725 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m21:01:01.683819 [debug] [Thread-1 (]: On model.p2p_audit.fct_dup_payment_candidates: Close
+[0m21:01:01.683819 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.684817 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EA859E80>]}
+[0m21:01:01.685818 [debug] [Thread-4 (]: On model.p2p_audit.fct_item_controls: Close
+[0m21:01:01.686820 [info ] [Thread-1 (]: 24 of 31 OK created sql table model main.fct_dup_payment_candidates ............ [[32mOK[0m in 1.18s]
+[0m21:01:01.687817 [debug] [Thread-1 (]: Finished running node model.p2p_audit.fct_dup_payment_candidates
+[0m21:01:01.687817 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '305ec7f8-7816-43c7-982d-109803b46a8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EA85BD40>]}
+[0m21:01:01.688816 [info ] [Thread-4 (]: 26 of 31 OK created sql table model main.fct_item_controls ..................... [[32mOK[0m in 1.18s]
+[0m21:01:01.688816 [debug] [Thread-4 (]: Finished running node model.p2p_audit.fct_item_controls
+[0m21:01:01.689963 [debug] [Thread-3 (]: Began running node test.p2p_audit.assert_values_and_ages_nonnegative
+[0m21:01:01.689963 [debug] [Thread-2 (]: Began running node test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b
+[0m21:01:01.691461 [debug] [Thread-1 (]: Began running node test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee
+[0m21:01:01.691461 [info ] [Thread-3 (]: 28 of 31 START test assert_values_and_ages_nonnegative ......................... [RUN]
+[0m21:01:01.692462 [debug] [Thread-4 (]: Began running node test.p2p_audit.unique_fct_item_controls_case_id.8200045751
+[0m21:01:01.692462 [info ] [Thread-2 (]: 29 of 31 START test not_null_fct_item_controls_case_id ......................... [RUN]
+[0m21:01:01.693581 [info ] [Thread-1 (]: 30 of 31 START test not_null_fct_item_controls_value_eur ....................... [RUN]
+[0m21:01:01.693581 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.p2p_audit.fct_grir_snapshot, now test.p2p_audit.assert_values_and_ages_nonnegative)
+[0m21:01:01.693581 [info ] [Thread-4 (]: 31 of 31 START test unique_fct_item_controls_case_id ........................... [RUN]
+[0m21:01:01.695086 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.p2p_audit.not_null_fct_grir_snapshot_value_eur.dc896360a9, now test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b)
+[0m21:01:01.695086 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.p2p_audit.fct_dup_payment_candidates, now test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee)
+[0m21:01:01.696094 [debug] [Thread-3 (]: Began compiling node test.p2p_audit.assert_values_and_ages_nonnegative
+[0m21:01:01.696094 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.p2p_audit.fct_item_controls, now test.p2p_audit.unique_fct_item_controls_case_id.8200045751)
+[0m21:01:01.697095 [debug] [Thread-2 (]: Began compiling node test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b
+[0m21:01:01.697602 [debug] [Thread-1 (]: Began compiling node test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee
+[0m21:01:01.699712 [debug] [Thread-3 (]: Writing injected SQL for node "test.p2p_audit.assert_values_and_ages_nonnegative"
+[0m21:01:01.700728 [debug] [Thread-4 (]: Began compiling node test.p2p_audit.unique_fct_item_controls_case_id.8200045751
+[0m21:01:01.708050 [debug] [Thread-2 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b"
+[0m21:01:01.715455 [debug] [Thread-1 (]: Writing injected SQL for node "test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee"
+[0m21:01:01.722712 [debug] [Thread-4 (]: Writing injected SQL for node "test.p2p_audit.unique_fct_item_controls_case_id.8200045751"
+[0m21:01:01.723956 [debug] [Thread-3 (]: Began executing node test.p2p_audit.assert_values_and_ages_nonnegative
+[0m21:01:01.725256 [debug] [Thread-2 (]: Began executing node test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b
+[0m21:01:01.727363 [debug] [Thread-3 (]: Writing runtime sql for node "test.p2p_audit.assert_values_and_ages_nonnegative"
+[0m21:01:01.727869 [debug] [Thread-1 (]: Began executing node test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee
+[0m21:01:01.729878 [debug] [Thread-2 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b"
+[0m21:01:01.730880 [debug] [Thread-4 (]: Began executing node test.p2p_audit.unique_fct_item_controls_case_id.8200045751
+[0m21:01:01.733363 [debug] [Thread-1 (]: Writing runtime sql for node "test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee"
+[0m21:01:01.735359 [debug] [Thread-4 (]: Writing runtime sql for node "test.p2p_audit.unique_fct_item_controls_case_id.8200045751"
+[0m21:01:01.736800 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b"
+[0m21:01:01.736800 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b: BEGIN
+[0m21:01:01.737796 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m21:01:01.737796 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.assert_values_and_ages_nonnegative"
+[0m21:01:01.739162 [debug] [Thread-3 (]: On test.p2p_audit.assert_values_and_ages_nonnegative: BEGIN
+[0m21:01:01.739668 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m21:01:01.739668 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.unique_fct_item_controls_case_id.8200045751"
+[0m21:01:01.740959 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.740959 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee"
+[0m21:01:01.740959 [debug] [Thread-4 (]: On test.p2p_audit.unique_fct_item_controls_case_id.8200045751: BEGIN
+[0m21:01:01.742445 [debug] [Thread-2 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b"
+[0m21:01:01.742445 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.743564 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee: BEGIN
+[0m21:01:01.744071 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m21:01:01.744071 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select case_id
+from "p2p"."main"."fct_item_controls"
+where case_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:01.745081 [debug] [Thread-3 (]: Using duckdb connection "test.p2p_audit.assert_values_and_ages_nonnegative"
+[0m21:01:01.745081 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:01:01.746079 [debug] [Thread-3 (]: On test.p2p_audit.assert_values_and_ages_nonnegative: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.assert_values_and_ages_nonnegative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select case_id from "p2p"."main"."fct_item_controls" where value_eur < 0
+union all
+select case_id from "p2p"."main"."fct_grir_snapshot" where age_days < 0 or value_eur < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:01.746079 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.747585 [debug] [Thread-4 (]: Using duckdb connection "test.p2p_audit.unique_fct_item_controls_case_id.8200045751"
+[0m21:01:01.748193 [debug] [Thread-4 (]: On test.p2p_audit.unique_fct_item_controls_case_id.8200045751: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.unique_fct_item_controls_case_id.8200045751"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    case_id as unique_field,
+    count(*) as n_records
+
+from "p2p"."main"."fct_item_controls"
+where case_id is not null
+group by case_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:01.748193 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.748971 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m21:01:01.749476 [debug] [Thread-1 (]: Using duckdb connection "test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee"
+[0m21:01:01.749476 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "p2p_audit", "target_name": "dev", "node_id": "test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select value_eur
+from "p2p"."main"."fct_item_controls"
+where value_eur is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m21:01:01.750492 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m21:01:01.752493 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b: ROLLBACK
+[0m21:01:01.754686 [debug] [Thread-3 (]: On test.p2p_audit.assert_values_and_ages_nonnegative: ROLLBACK
+[0m21:01:01.755693 [debug] [Thread-2 (]: On test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b: Close
+[0m21:01:01.756691 [info ] [Thread-2 (]: 29 of 31 PASS not_null_fct_item_controls_case_id ............................... [[32mPASS[0m in 0.06s]
+[0m21:01:01.757690 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m21:01:01.757690 [debug] [Thread-2 (]: Finished running node test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b
+[0m21:01:01.758688 [debug] [Thread-3 (]: On test.p2p_audit.assert_values_and_ages_nonnegative: Close
+[0m21:01:01.761037 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee: ROLLBACK
+[0m21:01:01.762036 [info ] [Thread-3 (]: 28 of 31 PASS assert_values_and_ages_nonnegative ............................... [[32mPASS[0m in 0.07s]
+[0m21:01:01.763037 [debug] [Thread-3 (]: Finished running node test.p2p_audit.assert_values_and_ages_nonnegative
+[0m21:01:01.764323 [debug] [Thread-1 (]: On test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee: Close
+[0m21:01:01.765322 [info ] [Thread-1 (]: 30 of 31 PASS not_null_fct_item_controls_value_eur ............................. [[32mPASS[0m in 0.07s]
+[0m21:01:01.766323 [debug] [Thread-1 (]: Finished running node test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee
+[0m21:01:01.774563 [debug] [Thread-4 (]: SQL status: OK in 0.026 seconds
+[0m21:01:01.776562 [debug] [Thread-4 (]: On test.p2p_audit.unique_fct_item_controls_case_id.8200045751: ROLLBACK
+[0m21:01:01.777559 [debug] [Thread-4 (]: On test.p2p_audit.unique_fct_item_controls_case_id.8200045751: Close
+[0m21:01:01.778652 [info ] [Thread-4 (]: 31 of 31 PASS unique_fct_item_controls_case_id ................................. [[32mPASS[0m in 0.08s]
+[0m21:01:01.778652 [debug] [Thread-4 (]: Finished running node test.p2p_audit.unique_fct_item_controls_case_id.8200045751
+[0m21:01:01.780869 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:01:01.780869 [debug] [MainThread]: On master: BEGIN
+[0m21:01:01.781868 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m21:01:01.781868 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m21:01:01.782959 [debug] [MainThread]: On master: COMMIT
+[0m21:01:01.782959 [debug] [MainThread]: Using duckdb connection "master"
+[0m21:01:01.783971 [debug] [MainThread]: On master: COMMIT
+[0m21:01:01.783971 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m21:01:01.784973 [debug] [MainThread]: On master: Close
+[0m21:01:01.784973 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:01:01.785972 [debug] [MainThread]: Connection 'create_p2p_main' was properly closed.
+[0m21:01:01.785972 [debug] [MainThread]: Connection 'list_p2p_main' was properly closed.
+[0m21:01:01.785972 [debug] [MainThread]: Connection 'test.p2p_audit.not_null_fct_item_controls_value_eur.ee07c7a9ee' was properly closed.
+[0m21:01:01.786974 [debug] [MainThread]: Connection 'test.p2p_audit.not_null_fct_item_controls_case_id.07dc530f0b' was properly closed.
+[0m21:01:01.786974 [debug] [MainThread]: Connection 'test.p2p_audit.assert_values_and_ages_nonnegative' was properly closed.
+[0m21:01:01.787973 [debug] [MainThread]: Connection 'test.p2p_audit.unique_fct_item_controls_case_id.8200045751' was properly closed.
+[0m21:01:01.787973 [info ] [MainThread]: 
+[0m21:01:01.788973 [info ] [MainThread]: Finished running 5 table models, 24 data tests, 2 view models in 0 hours 0 minutes and 4.16 seconds (4.16s).
+[0m21:01:01.793972 [debug] [MainThread]: Command end result
+[0m21:01:01.841885 [debug] [MainThread]: Wrote artifact WritableManifest to dbt\../data/dbt_target\manifest.json
+[0m21:01:01.847897 [debug] [MainThread]: Wrote artifact SemanticManifest to dbt\../data/dbt_target\semantic_manifest.json
+[0m21:01:01.851897 [debug] [MainThread]: Wrote artifact OsiDocument to dbt\../data/dbt_target\osi_document.json
+[0m21:01:01.860897 [debug] [MainThread]: Wrote artifact RunExecutionResult to dbt\../data/dbt_target\run_results.json
+[0m21:01:01.862403 [info ] [MainThread]: 
+[0m21:01:01.862855 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:01:01.863861 [info ] [MainThread]: 
+[0m21:01:01.863861 [info ] [MainThread]: Done. PASS=31 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=31
+[0m21:01:01.864869 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigLogPathDeprecation: 1 occurrence
+- ConfigTargetPathDeprecation: 1 occurrence
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m21:01:01.865875 [debug] [MainThread]: Command `dbt build` succeeded at 21:01:01.865875 after 8.40 seconds
+[0m21:01:01.866881 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0EB782750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E939AA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0E8F227B0>]}
+[0m21:01:01.866881 [debug] [MainThread]: Flushing usage events
+[0m21:01:02.630815 [debug] [MainThread]: An error was encountered while trying to flush usage events

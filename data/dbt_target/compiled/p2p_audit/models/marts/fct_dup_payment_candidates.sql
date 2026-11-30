@@ -1,6 +1,7 @@
 -- Candidate duplicate payments: same vendor, same item value, cleared within N days of each
 -- other, on DIFFERENT purchasing documents. These are candidates for review, not confirmed
--- duplicates (equal values can be legitimate repeat orders).
+-- duplicates (equal values can be legitimate repeat orders). days_apart = 0 mostly means one
+-- payment run clearing several POs together; the analysis keeps only days_apart >= 1.
 with pay as (
     select case_id, purchasing_document, vendor, first_clear_ts,
            coalesce(po_value_eur, final_value_eur) as value_eur

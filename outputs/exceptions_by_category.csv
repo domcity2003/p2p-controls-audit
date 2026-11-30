@@ -1,0 +1,29 @@
+control,item_category,population,exceptions,rate,exception_eur
+P2P-01,"3-way match, invoice after GR",9676,1,0.00010334849111202976,334.0
+P2P-01,"3-way match, invoice before GR",173698,673,0.00387454086978549,1189413.0
+P2P-02,"3-way match, invoice after GR",11128,0,0.0,0.0
+P2P-03,2-way match,687,0,0.0,0.0
+P2P-03,"3-way match, invoice after GR",11128,1502,0.13497483824586629,4369918.0
+P2P-03,"3-way match, invoice before GR",199564,0,0.0,0.0
+P2P-04,2-way match,687,560,0.8151382823871907,8894082.0
+P2P-04,"3-way match, invoice after GR",10722,329,0.03068457377354971,35262818.0
+P2P-04,"3-way match, invoice before GR",198537,2613,0.013161274724610527,3897031.0
+P2P-05,2-way match,687,1,0.001455604075691412,88080.0
+P2P-05,"3-way match, invoice after GR",14539,305,0.020978059013687322,67971843.0
+P2P-05,"3-way match, invoice before GR",206796,3096,0.014971276040155516,26979395.0
+P2P-05,Consignment,13466,4,0.0002970444081390168,0.0
+P2P-06,2-way match,687,0,0.0,0.0
+P2P-06,"3-way match, invoice after GR",14539,220,0.015131714698397414,2767463.0
+P2P-06,"3-way match, invoice before GR",206796,2391,0.011562119189926305,22013013.0
+P2P-06,Consignment,13466,255,0.01893658101886232,0.0
+P2P-07,2-way match,666,0,0.0,0.0
+P2P-07,"3-way match, invoice after GR",9319,0,0.0,0.0
+P2P-07,"3-way match, invoice before GR",178591,0,0.0,0.0
+P2P-08,"3-way match, invoice after GR",6463,0,0.0,0.0
+P2P-08,"3-way match, invoice before GR",165366,0,0.0,0.0
+P2P-09,"3-way match, invoice after GR",7469,2351,0.31476770652028385,70107669.0
+P2P-09,"3-way match, invoice before GR",163431,2756,0.016863385771365286,14779188.0
+P2P-09,Consignment,13456,42,0.00312128418549346,0.0
+P2P-10,2-way match,295,15,0.05084745762711865,243493.0
+P2P-10,"3-way match, invoice after GR",9139,349,0.03818798555640661,50575878.0
+P2P-10,"3-way match, invoice before GR",160091,2162,0.01350481913411747,10665737.0

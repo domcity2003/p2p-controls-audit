@@ -1,0 +1,1152 @@
+{
+  "census": {
+    "P2P-01": {
+      "column": "c01_cleared_without_gr",
+      "population": 183374,
+      "exceptions": 674,
+      "rate": 0.0036755483329152443,
+      "eur": 1189747.0,
+      "population_eur": 734594211.0
+    },
+    "P2P-02": {
+      "column": "c01b_invoice_before_gr_in_gr_based",
+      "population": 11128,
+      "exceptions": 0,
+      "rate": 0.0,
+      "eur": 0.0,
+      "population_eur": 161075352.0
+    },
+    "P2P-03": {
+      "column": "c02_value_differs_at_invoice",
+      "population": 211379,
+      "exceptions": 1502,
+      "rate": 0.007105720057337768,
+      "eur": 4369918.0,
+      "population_eur": 848089928.0
+    },
+    "P2P-04": {
+      "column": "c03_after_the_fact_po",
+      "population": 209946,
+      "exceptions": 3502,
+      "rate": 0.016680479742409954,
+      "eur": 48053931.0,
+      "population_eur": 847048199.0
+    },
+    "P2P-05": {
+      "column": "c04a_price_change_after_receipt",
+      "population": 235488,
+      "exceptions": 3406,
+      "rate": 0.014463582008425058,
+      "eur": 95039318.0,
+      "population_eur": 888443430.0
+    },
+    "P2P-06": {
+      "column": "c04b_qty_change_after_receipt",
+      "population": 235488,
+      "exceptions": 2866,
+      "rate": 0.01217047153145808,
+      "eur": 24780476.0,
+      "population_eur": 888443430.0
+    },
+    "P2P-07": {
+      "column": "c05a_same_user_po_and_invoice",
+      "population": 188576,
+      "exceptions": 0,
+      "rate": 0.0,
+      "eur": 0.0,
+      "population_eur": 813545447.0
+    },
+    "P2P-08": {
+      "column": "c05b_same_user_gr_and_invoice",
+      "population": 171829,
+      "exceptions": 0,
+      "rate": 0.0,
+      "eur": 0.0,
+      "population_eur": 691796639.0
+    },
+    "P2P-09": {
+      "column": "c05c_same_user_po_and_gr",
+      "population": 184356,
+      "exceptions": 5149,
+      "rate": 0.027929657835926144,
+      "eur": 84886857.0,
+      "population_eur": 724873929.0
+    },
+    "P2P-10": {
+      "column": "c05d_same_user_invoice_and_payment",
+      "population": 169525,
+      "exceptions": 2526,
+      "rate": 0.014900457159710957,
+      "eur": 61485108.0,
+      "population_eur": 685847606.0
+    },
+    "any_of_main": {
+      "items": 12334,
+      "share": 0.04899616261609477,
+      "eur": 168179428.0
+    },
+    "totals": {
+      "items": 251734,
+      "value_eur": 996818747.0,
+      "vendors": 1975
+    },
+    "top_vendors": {
+      "P2P-01": [
+        {
+          "vendor": "vendorID_0184",
+          "exceptions": 2,
+          "eur": 86983.0,
+          "share_of_control_eur": 0.07311050164446727
+        },
+        {
+          "vendor": "vendorID_0042",
+          "exceptions": 1,
+          "eur": 58815.0,
+          "share_of_control_eur": 0.04943487985260732
+        },
+        {
+          "vendor": "vendorID_0778",
+          "exceptions": 2,
+          "eur": 56118.0,
+          "share_of_control_eur": 0.047168011350312296
+        },
+        {
+          "vendor": "vendorID_0167",
+          "exceptions": 12,
+          "eur": 52592.0,
+          "share_of_control_eur": 0.044204356052169075
+        },
+        {
+          "vendor": "vendorID_0159",
+          "exceptions": 1,
+          "eur": 44442.0,
+          "share_of_control_eur": 0.037354160170187445
+        }
+      ],
+      "P2P-04": [
+        {
+          "vendor": "vendorID_0053",
+          "exceptions": 1,
+          "eur": 7815013.0,
+          "share_of_control_eur": 0.16263004581248514
+        },
+        {
+          "vendor": "vendorID_0009",
+          "exceptions": 2,
+          "eur": 4042154.0,
+          "share_of_control_eur": 0.08411703092510787
+        },
+        {
+          "vendor": "vendorID_0201",
+          "exceptions": 3,
+          "eur": 3880769.0,
+          "share_of_control_eur": 0.08075861681326342
+        },
+        {
+          "vendor": "vendorID_0388",
+          "exceptions": 3,
+          "eur": 3750204.0,
+          "share_of_control_eur": 0.07804156542364869
+        },
+        {
+          "vendor": "vendorID_0397",
+          "exceptions": 1,
+          "eur": 2598076.0,
+          "share_of_control_eur": 0.05406583698636434
+        }
+      ],
+      "P2P-05": [
+        {
+          "vendor": "vendorID_0396",
+          "exceptions": 3,
+          "eur": 8890019.0,
+          "share_of_control_eur": 0.09354043344460869
+        },
+        {
+          "vendor": "vendorID_0053",
+          "exceptions": 2,
+          "eur": 8059232.0,
+          "share_of_control_eur": 0.08479892500912097
+        },
+        {
+          "vendor": "vendorID_0388",
+          "exceptions": 16,
+          "eur": 7257659.0,
+          "share_of_control_eur": 0.0763648051430672
+        },
+        {
+          "vendor": "vendorID_0009",
+          "exceptions": 3,
+          "eur": 5710418.0,
+          "share_of_control_eur": 0.06008479564215728
+        },
+        {
+          "vendor": "vendorID_0020",
+          "exceptions": 1,
+          "eur": 4312806.0,
+          "share_of_control_eur": 0.04537917664771121
+        }
+      ],
+      "P2P-10": [
+        {
+          "vendor": "vendorID_0053",
+          "exceptions": 3,
+          "eur": 7980423.0,
+          "share_of_control_eur": 0.12979440485003296
+        },
+        {
+          "vendor": "vendorID_0388",
+          "exceptions": 14,
+          "eur": 7916577.0,
+          "share_of_control_eur": 0.12875600706434476
+        },
+        {
+          "vendor": "vendorID_0234",
+          "exceptions": 2,
+          "eur": 7586382.0,
+          "share_of_control_eur": 0.12338568226959933
+        },
+        {
+          "vendor": "vendorID_0330",
+          "exceptions": 1,
+          "eur": 3550704.0,
+          "share_of_control_eur": 0.05774900810127877
+        },
+        {
+          "vendor": "vendorID_0201",
+          "exceptions": 1,
+          "eur": 3348498.0,
+          "share_of_control_eur": 0.05446030931587532
+        }
+      ]
+    }
+  },
+  "sod_users": [
+    {
+      "user_id": "user_015",
+      "items": 786
+    },
+    {
+      "user_id": "user_013",
+      "items": 368
+    },
+    {
+      "user_id": "user_006",
+      "items": 356
+    },
+    {
+      "user_id": "user_012",
+      "items": 315
+    },
+    {
+      "user_id": "user_004",
+      "items": 279
+    }
+  ],
+  "duplicates": {
+    "window_days": 7,
+    "min_value_eur": 1000.0,
+    "pairs_same_run_excluded": 190827,
+    "candidate_pairs": 1723,
+    "candidate_items": 1817,
+    "candidate_eur_later_item": 47681704.0,
+    "vendors": 169,
+    "largest": [
+      {
+        "vendor": "vendorID_0479",
+        "value_eur": 133811.0,
+        "days_apart": 3
+      },
+      {
+        "vendor": "vendorID_0479",
+        "value_eur": 133811.0,
+        "days_apart": 3
+      },
+      {
+        "vendor": "vendorID_0479",
+        "value_eur": 127742.0,
+        "days_apart": 1
+      },
+      {
+        "vendor": "vendorID_0479",
+        "value_eur": 127742.0,
+        "days_apart": 1
+      },
+      {
+        "vendor": "vendorID_0479",
+        "value_eur": 127742.0,
+        "days_apart": 1
+      }
+    ]
+  },
+  "benford": {
+    "overall": {
+      "n": 211322,
+      "observed_counts": [
+        62150,
+        38067,
+        27521,
+        22753,
+        16913,
+        14082,
+        11224,
+        10421,
+        8191
+      ],
+      "observed_share": [
+        0.2941,
+        0.18014,
+        0.13023,
+        0.10767,
+        0.08003,
+        0.06664,
+        0.05311,
+        0.04931,
+        0.03876
+      ],
+      "expected_share": [
+        0.30103,
+        0.17609,
+        0.12494,
+        0.09691,
+        0.07918,
+        0.06695,
+        0.05799,
+        0.05115,
+        0.04576
+      ],
+      "chi2": 682.2427283585382,
+      "chi2_p": 4.756356135805631e-142,
+      "chi2_crit_5pct": 15.50731305586545,
+      "mad": 0.004656172108211381,
+      "mad_label": "close conformity",
+      "z_by_digit": [
+        6.94,
+        4.88,
+        7.36,
+        16.72,
+        1.45,
+        0.56,
+        9.59,
+        3.83,
+        15.39
+      ]
+    },
+    "by_category": {
+      "2-way match": {
+        "n": 686,
+        "observed_counts": [
+          240,
+          141,
+          64,
+          59,
+          47,
+          50,
+          29,
+          28,
+          28
+        ],
+        "observed_share": [
+          0.34985,
+          0.20554,
+          0.09329,
+          0.08601,
+          0.06851,
+          0.07289,
+          0.04227,
+          0.04082,
+          0.04082
+        ],
+        "expected_share": [
+          0.30103,
+          0.17609,
+          0.12494,
+          0.09691,
+          0.07918,
+          0.06695,
+          0.05799,
+          0.05115,
+          0.04576
+        ],
+        "chi2": 21.219206463624342,
+        "chi2_p": 0.00658736810346699,
+        "chi2_crit_5pct": 15.50731305586545,
+        "mad": 0.018713742007033005,
+        "mad_label": "nonconformity",
+        "z_by_digit": [
+          2.75,
+          1.97,
+          2.45,
+          0.9,
+          0.96,
+          0.55,
+          1.68,
+          1.14,
+          0.53
+        ]
+      },
+      "3-way match, invoice after GR": {
+        "n": 11115,
+        "observed_counts": [
+          2856,
+          1895,
+          1436,
+          1070,
+          1014,
+          982,
+          620,
+          700,
+          542
+        ],
+        "observed_share": [
+          0.25695,
+          0.17049,
+          0.12919,
+          0.09627,
+          0.09123,
+          0.08835,
+          0.05578,
+          0.06298,
+          0.04876
+        ],
+        "expected_share": [
+          0.30103,
+          0.17609,
+          0.12494,
+          0.09691,
+          0.07918,
+          0.06695,
+          0.05799,
+          0.05115,
+          0.04576
+        ],
+        "chi2": 205.3222509165445,
+        "chi2_p": 4.826788025133868e-40,
+        "chi2_crit_5pct": 15.50731305586545,
+        "mad": 0.011674674492939133,
+        "mad_label": "acceptable conformity",
+        "z_by_digit": [
+          10.12,
+          1.54,
+          1.34,
+          0.21,
+          4.69,
+          9.01,
+          0.98,
+          5.64,
+          1.49
+        ]
+      },
+      "3-way match, invoice before GR": {
+        "n": 199521,
+        "observed_counts": [
+          59054,
+          36031,
+          26021,
+          21624,
+          15852,
+          13050,
+          10575,
+          9693,
+          7621
+        ],
+        "observed_share": [
+          0.29598,
+          0.18059,
+          0.13042,
+          0.10838,
+          0.07945,
+          0.06541,
+          0.053,
+          0.04858,
+          0.0382
+        ],
+        "expected_share": [
+          0.30103,
+          0.17609,
+          0.12494,
+          0.09691,
+          0.07918,
+          0.06695,
+          0.05799,
+          0.05115,
+          0.04576
+        ],
+        "chi2": 726.575399135214,
+        "chi2_p": 1.356278388161687e-151,
+        "chi2_crit_5pct": 15.50731305586545,
+        "mad": 0.0048252120908222245,
+        "mad_label": "close conformity",
+        "z_by_digit": [
+          4.92,
+          5.27,
+          7.4,
+          17.31,
+          0.44,
+          2.75,
+          9.53,
+          5.21,
+          16.16
+        ]
+      }
+    },
+    "vendors_tested": 119,
+    "vendors_nonconforming": 104,
+    "worst_vendors": [
+      {
+        "vendor": "vendorID_1327",
+        "n": 346,
+        "mad": 0.1489040600515495,
+        "label": "nonconformity",
+        "chi2": 984.9547312538821
+      },
+      {
+        "vendor": "vendorID_0184",
+        "n": 617,
+        "mad": 0.14294988394451316,
+        "label": "nonconformity",
+        "chi2": 2667.636597953735
+      },
+      {
+        "vendor": "vendorID_0233",
+        "n": 346,
+        "mad": 0.1365467494332189,
+        "label": "nonconformity",
+        "chi2": 1810.950651298795
+      }
+    ]
+  },
+  "sampling": {
+    "tolerable_rate": 0.05,
+    "zero_dev_n_at_5pct": 59,
+    "zero_dev_n_at_2pct": 149,
+    "controls": {
+      "P2P-01": {
+        "population": 183374,
+        "census_deviations": 674,
+        "census_rate": 0.0036755483329152443,
+        "one_audit": {
+          "60": {
+            "sample_deviations": 0,
+            "sample_rate": 0.0,
+            "upper_bound_95": 0.04870291331009749
+          },
+          "200": {
+            "sample_deviations": 2,
+            "sample_rate": 0.01,
+            "upper_bound_95": 0.031142599414083726
+          },
+          "500": {
+            "sample_deviations": 2,
+            "sample_rate": 0.004,
+            "upper_bound_95": 0.012537605409672668
+          }
+        },
+        "simulations": [
+          {
+            "n": 60,
+            "true_rate": 0.0036755483329152443,
+            "mean_sample_rate": 0.003803333333333333,
+            "mean_upper_bound": 0.05499950431758408,
+            "share_bound_covers_true_rate": 1.0,
+            "share_zero_deviations": 0.7947,
+            "share_conclude_within_tolerable": 0.7947,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 200,
+            "true_rate": 0.0036755483329152443,
+            "mean_sample_rate": 0.0036829999999999996,
+            "mean_upper_bound": 0.020987260508079204,
+            "share_bound_covers_true_rate": 1.0,
+            "share_zero_deviations": 0.4799,
+            "share_conclude_within_tolerable": 0.9994,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 500,
+            "true_rate": 0.0036755483329152443,
+            "mean_sample_rate": 0.0036566000000000003,
+            "mean_upper_bound": 0.011836199499708914,
+            "share_bound_covers_true_rate": 1.0,
+            "share_zero_deviations": 0.1591,
+            "share_conclude_within_tolerable": 1.0,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 1000,
+            "true_rate": 0.0036755483329152443,
+            "mean_sample_rate": 0.0036998000000000005,
+            "mean_upper_bound": 0.00862753771168193,
+            "share_bound_covers_true_rate": 0.9751,
+            "share_zero_deviations": 0.0249,
+            "share_conclude_within_tolerable": 1.0,
+            "truth_within_tolerable": true
+          }
+        ]
+      },
+      "P2P-04": {
+        "population": 209946,
+        "census_deviations": 3502,
+        "census_rate": 0.016680479742409954,
+        "one_audit": {
+          "60": {
+            "sample_deviations": 0,
+            "sample_rate": 0.0,
+            "upper_bound_95": 0.04870291331009749
+          },
+          "200": {
+            "sample_deviations": 2,
+            "sample_rate": 0.01,
+            "upper_bound_95": 0.031142599414083726
+          },
+          "500": {
+            "sample_deviations": 8,
+            "sample_rate": 0.016,
+            "upper_bound_95": 0.028683663885716783
+          }
+        },
+        "simulations": [
+          {
+            "n": 60,
+            "true_rate": 0.016680479742409954,
+            "mean_sample_rate": 0.01661666666666667,
+            "mean_upper_bound": 0.07515277264994154,
+            "share_bound_covers_true_rate": 1.0,
+            "share_zero_deviations": 0.3676,
+            "share_conclude_within_tolerable": 0.3676,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 200,
+            "true_rate": 0.016680479742409954,
+            "mean_sample_rate": 0.0167965,
+            "mean_upper_bound": 0.040358309627780815,
+            "share_bound_covers_true_rate": 0.967,
+            "share_zero_deviations": 0.033,
+            "share_conclude_within_tolerable": 0.7523,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 500,
+            "true_rate": 0.016680479742409954,
+            "mean_sample_rate": 0.0167868,
+            "mean_upper_bound": 0.02954878814734444,
+            "share_bound_covers_true_rate": 0.9712,
+            "share_zero_deviations": 0.0004,
+            "share_conclude_within_tolerable": 0.9955,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 1000,
+            "true_rate": 0.016680479742409954,
+            "mean_sample_rate": 0.0166883,
+            "mean_upper_bound": 0.02497216482458507,
+            "share_bound_covers_true_rate": 0.9729,
+            "share_zero_deviations": 0.0,
+            "share_conclude_within_tolerable": 1.0,
+            "truth_within_tolerable": true
+          }
+        ]
+      },
+      "P2P-10": {
+        "population": 169525,
+        "census_deviations": 2526,
+        "census_rate": 0.014900457159710957,
+        "one_audit": {
+          "60": {
+            "sample_deviations": 0,
+            "sample_rate": 0.0,
+            "upper_bound_95": 0.04870291331009749
+          },
+          "200": {
+            "sample_deviations": 7,
+            "sample_rate": 0.035,
+            "upper_bound_95": 0.06473252213684852
+          },
+          "500": {
+            "sample_deviations": 5,
+            "sample_rate": 0.01,
+            "upper_bound_95": 0.020910322942267072
+          }
+        },
+        "simulations": [
+          {
+            "n": 60,
+            "true_rate": 0.014900457159710957,
+            "mean_sample_rate": 0.014868333333333334,
+            "mean_upper_bound": 0.07247749633157223,
+            "share_bound_covers_true_rate": 1.0,
+            "share_zero_deviations": 0.41,
+            "share_conclude_within_tolerable": 0.41,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 200,
+            "true_rate": 0.014900457159710957,
+            "mean_sample_rate": 0.014917000000000001,
+            "mean_upper_bound": 0.037738278558164265,
+            "share_bound_covers_true_rate": 0.9508,
+            "share_zero_deviations": 0.0492,
+            "share_conclude_within_tolerable": 0.82,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 500,
+            "true_rate": 0.014900457159710957,
+            "mean_sample_rate": 0.014974200000000002,
+            "mean_upper_bound": 0.027245311903372944,
+            "share_bound_covers_true_rate": 0.9828,
+            "share_zero_deviations": 0.0006,
+            "share_conclude_within_tolerable": 0.999,
+            "truth_within_tolerable": true
+          },
+          {
+            "n": 1000,
+            "true_rate": 0.014900457159710957,
+            "mean_sample_rate": 0.0149174,
+            "mean_upper_bound": 0.022853728079583465,
+            "share_bound_covers_true_rate": 0.9664,
+            "share_zero_deviations": 0.0,
+            "share_conclude_within_tolerable": 1.0,
+            "truth_within_tolerable": true
+          }
+        ]
+      }
+    }
+  },
+  "grir": {
+    "year_end": "2018-12-31",
+    "year_end_items": 14545,
+    "year_end_eur": 58778915.0,
+    "year_end_aging": {
+      "0-30": {
+        "items": 5313,
+        "eur": 25370965.0,
+        "share": 0.4316337754788431
+      },
+      "31-60": {
+        "items": 2964,
+        "eur": 11585701.0,
+        "share": 0.19710641137217316
+      },
+      "61-90": {
+        "items": 1520,
+        "eur": 4987979.0,
+        "share": 0.08486000464622391
+      },
+      "90+": {
+        "items": 4748,
+        "eur": 16834270.0,
+        "share": 0.28639980850275987
+      }
+    },
+    "over_30_eur": 33407950.0,
+    "over_60_eur": 21822249.0,
+    "over_90_eur": 16834270.0,
+    "quarter_ends": {
+      "2018-03-31": 23703806.0,
+      "2018-06-30": 50284793.0,
+      "2018-09-30": 41896189.0,
+      "2018-12-31": 58778915.0
+    },
+    "rollforward": [
+      {
+        "period_end": "2018-01-31",
+        "opening_eur": 0.0,
+        "new_goods_received_eur": 44817210.0,
+        "invoiced_eur": 0.0,
+        "reversed_or_deleted_eur": 0.0,
+        "closing_eur": 44817210.0,
+        "check_eur": 0.0,
+        "opening_items": 0,
+        "added_items": 4759,
+        "released_items": 0,
+        "closing_items": 4759
+      },
+      {
+        "period_end": "2018-02-28",
+        "opening_eur": 44817210.0,
+        "new_goods_received_eur": 34046458.0,
+        "invoiced_eur": -36931370.0,
+        "reversed_or_deleted_eur": -3966266.0,
+        "closing_eur": 37966032.0,
+        "check_eur": 0.0,
+        "opening_items": 4759,
+        "added_items": 7621,
+        "released_items": 3300,
+        "closing_items": 9080
+      },
+      {
+        "period_end": "2018-03-31",
+        "opening_eur": 37966032.0,
+        "new_goods_received_eur": 14395801.0,
+        "invoiced_eur": -28658027.0,
+        "reversed_or_deleted_eur": 0.0,
+        "closing_eur": 23703806.0,
+        "check_eur": 0.0,
+        "opening_items": 9080,
+        "added_items": 5159,
+        "released_items": 6295,
+        "closing_items": 7944
+      },
+      {
+        "period_end": "2018-04-30",
+        "opening_eur": 23703806.0,
+        "new_goods_received_eur": 26612600.0,
+        "invoiced_eur": -12662363.0,
+        "reversed_or_deleted_eur": -3815711.0,
+        "closing_eur": 33838332.0,
+        "check_eur": 0.0,
+        "opening_items": 7944,
+        "added_items": 7982,
+        "released_items": 3556,
+        "closing_items": 12370
+      },
+      {
+        "period_end": "2018-05-31",
+        "opening_eur": 33838332.0,
+        "new_goods_received_eur": 31699172.0,
+        "invoiced_eur": -21664656.0,
+        "reversed_or_deleted_eur": -68486.0,
+        "closing_eur": 43804362.0,
+        "check_eur": 0.0,
+        "opening_items": 12370,
+        "added_items": 9356,
+        "released_items": 6960,
+        "closing_items": 14766
+      },
+      {
+        "period_end": "2018-06-30",
+        "opening_eur": 43804362.0,
+        "new_goods_received_eur": 32777439.0,
+        "invoiced_eur": -26280722.0,
+        "reversed_or_deleted_eur": -16286.0,
+        "closing_eur": 50284793.0,
+        "check_eur": 0.0,
+        "opening_items": 14766,
+        "added_items": 10292,
+        "released_items": 7336,
+        "closing_items": 17722
+      },
+      {
+        "period_end": "2018-07-31",
+        "opening_eur": 50284793.0,
+        "new_goods_received_eur": 35723137.0,
+        "invoiced_eur": -36640587.0,
+        "reversed_or_deleted_eur": -249.0,
+        "closing_eur": 49367094.0,
+        "check_eur": 0.0,
+        "opening_items": 17722,
+        "added_items": 11015,
+        "released_items": 10193,
+        "closing_items": 18544
+      },
+      {
+        "period_end": "2018-08-31",
+        "opening_eur": 49367094.0,
+        "new_goods_received_eur": 36479537.0,
+        "invoiced_eur": -29758314.0,
+        "reversed_or_deleted_eur": -27691.0,
+        "closing_eur": 56060626.0,
+        "check_eur": 0.0,
+        "opening_items": 18544,
+        "added_items": 9344,
+        "released_items": 10944,
+        "closing_items": 16944
+      },
+      {
+        "period_end": "2018-09-30",
+        "opening_eur": 56060626.0,
+        "new_goods_received_eur": 29718942.0,
+        "invoiced_eur": -43860232.0,
+        "reversed_or_deleted_eur": -23147.0,
+        "closing_eur": 41896189.0,
+        "check_eur": 0.0,
+        "opening_items": 16944,
+        "added_items": 7660,
+        "released_items": 10847,
+        "closing_items": 13757
+      },
+      {
+        "period_end": "2018-10-31",
+        "opening_eur": 41896189.0,
+        "new_goods_received_eur": 40105801.0,
+        "invoiced_eur": -29575945.0,
+        "reversed_or_deleted_eur": -216.0,
+        "closing_eur": 52425829.0,
+        "check_eur": 0.0,
+        "opening_items": 13757,
+        "added_items": 10504,
+        "released_items": 7598,
+        "closing_items": 16663
+      },
+      {
+        "period_end": "2018-11-30",
+        "opening_eur": 52425829.0,
+        "new_goods_received_eur": 45797695.0,
+        "invoiced_eur": -29487868.0,
+        "reversed_or_deleted_eur": -14246.0,
+        "closing_eur": 68721410.0,
+        "check_eur": 0.0,
+        "opening_items": 16663,
+        "added_items": 11456,
+        "released_items": 8511,
+        "closing_items": 19608
+      },
+      {
+        "period_end": "2018-12-31",
+        "opening_eur": 68721410.0,
+        "new_goods_received_eur": 31404966.0,
+        "invoiced_eur": -41342734.0,
+        "reversed_or_deleted_eur": -4727.0,
+        "closing_eur": 58778915.0,
+        "check_eur": 0.0,
+        "opening_items": 19608,
+        "added_items": 5570,
+        "released_items": 10633,
+        "closing_items": 14545
+      }
+    ],
+    "rollforward_max_abs_check_eur": 0.0
+  },
+  "mining": {
+    "categories": {
+      "3-way match, invoice after GR": {
+        "items": 15182,
+        "variants": 582,
+        "conforming_items": 14416,
+        "conformance_rate": 0.9495455144249769,
+        "mean_replay_fitness": 0.997486203994213,
+        "top_variant": {
+          "variant": "PO>GR>IR>CLR",
+          "items": 7271,
+          "share": 0.47892240811487286
+        },
+        "top_deviations": [
+          {
+            "variant": "PO>GR>IR>CLR>xIR>IR>CLR",
+            "items": 109,
+            "share": 0.007179554735871427,
+            "why": "invoice receipt cancelled"
+          },
+          {
+            "variant": "PO>GR>IR>xIR>CLR>IR>CLR",
+            "items": 80,
+            "share": 0.005269397971281781,
+            "why": "invoice receipt cancelled"
+          },
+          {
+            "variant": "PO>GR>IR>CLR>IR>CLR",
+            "items": 76,
+            "share": 0.005005928072717692,
+            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+          },
+          {
+            "variant": "PO>GR>IR>CLR>IR",
+            "items": 32,
+            "share": 0.0021077591885127122,
+            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+          },
+          {
+            "variant": "PO>PRC>GR>IR>xIR>CLR>IR>CLR",
+            "items": 31,
+            "share": 0.00204189171387169,
+            "why": "invoice receipt cancelled; price changed"
+          }
+        ],
+        "deviation_reasons": {
+          "invoice receipt cancelled": 277,
+          "out-of-order (e.g. invoice before receipt) or payment without invoice": 184,
+          "invoice receipt cancelled; price changed": 83,
+          "price changed": 83,
+          "invoice receipt cancelled; quantity changed": 33,
+          "quantity changed": 27,
+          "goods receipt cancelled; invoice receipt cancelled; price changed": 25,
+          "goods receipt cancelled": 15,
+          "goods receipt cancelled; invoice receipt cancelled": 15,
+          "goods receipt cancelled; price changed": 14,
+          "invoice receipt cancelled; price changed; quantity changed": 5,
+          "price changed; quantity changed": 4,
+          "quantity changed; PO item deleted": 1
+        },
+        "intended_tree": "->('PO', *(X(tau,->(*('GR',tau),X(tau,->(*('IR',tau),X(tau,*('CLR',tau)))))),tau))",
+        "discovered_tree_im_f_20pct_noise": "->( 'PO', X( 'DEL', +( ->( *( 'GR', tau ), X( tau, +( *( 'IR', tau ), *( 'CLR', tau ) ) ) ), X( tau, +( X( tau, *( 'xGR', tau ) ), X( tau, *( 'PRC', tau ) ), X( tau, ->( X( tau, *( 'QTY', tau ) ), X( tau, *( 'xIR', tau ) ) ) ) ) ) ) ) )"
+      },
+      "3-way match, invoice before GR": {
+        "items": 221010,
+        "variants": 1304,
+        "conforming_items": 197411,
+        "conformance_rate": 0.8932220261526628,
+        "mean_replay_fitness": 0.9803305629177732,
+        "top_variant": {
+          "variant": "PO>GR>IR>CLR",
+          "items": 136589,
+          "share": 0.61802180896792
+        },
+        "top_deviations": [
+          {
+            "variant": "PO>IR>GR>CLR",
+            "items": 12469,
+            "share": 0.0564182616171214,
+            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+          },
+          {
+            "variant": "PO>GR",
+            "items": 5867,
+            "share": 0.026546310121713948,
+            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+          },
+          {
+            "variant": "PO>IR>GR",
+            "items": 1147,
+            "share": 0.005189810415818289,
+            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+          },
+          {
+            "variant": "PO>QTY>GR",
+            "items": 628,
+            "share": 0.0028415003845979818,
+            "why": "quantity changed"
+          },
+          {
+            "variant": "PO>QTY>IR>GR>CLR",
+            "items": 537,
+            "share": 0.0024297543097597392,
+            "why": "quantity changed"
+          }
+        ],
+        "deviation_reasons": {
+          "out-of-order (e.g. invoice before receipt) or payment without invoice": 19622,
+          "quantity changed": 1625,
+          "price changed": 897,
+          "invoice receipt cancelled": 502,
+          "goods receipt cancelled; invoice receipt cancelled": 303,
+          "price changed; quantity changed": 227,
+          "goods receipt cancelled": 86,
+          "goods receipt cancelled; invoice receipt cancelled; price changed": 78,
+          "invoice receipt cancelled; quantity changed": 73,
+          "goods receipt cancelled; PO item deleted": 42,
+          "PO item deleted": 34,
+          "invoice receipt cancelled; price changed": 34,
+          "goods receipt cancelled; invoice receipt cancelled; quantity changed": 14,
+          "goods receipt cancelled; quantity changed": 13,
+          "goods receipt cancelled; price changed; quantity changed": 11,
+          "goods receipt cancelled; price changed": 10,
+          "invoice receipt cancelled; price changed; quantity changed": 8,
+          "goods receipt cancelled; quantity changed; PO item deleted": 5,
+          "quantity changed; PO item deleted": 5,
+          "paid with no invoice receipt on file": 3,
+          "goods receipt cancelled; price changed; PO item deleted": 3,
+          "goods receipt cancelled; invoice receipt cancelled; price changed; quantity changed": 1,
+          "goods receipt cancelled; invoice receipt cancelled; PO item deleted": 1,
+          "goods receipt cancelled; price changed; quantity changed; PO item deleted": 1,
+          "price changed; PO item deleted": 1
+        },
+        "intended_tree": "->('PO', *(X(tau,X(*('GR',tau),->(X(*('IR',tau),+(*('GR',tau),*('IR',tau))),X(tau,*('CLR',tau))))),tau))",
+        "discovered_tree_im_f_20pct_noise": "->( 'PO', X( 'DEL', ->( +( *( 'GR', tau ), X( tau, +( X( tau, *( 'QTY', tau ) ), X( tau, ->( 'PRC', X( tau, 'xGR' ) ) ) ) ) ), X( tau, 'xIR' ), *( 'IR', tau ), *( 'CLR', tau ) ) ) )"
+      },
+      "2-way match": {
+        "items": 1044,
+        "variants": 13,
+        "conforming_items": 1044,
+        "conformance_rate": 1.0,
+        "mean_replay_fitness": 1.0,
+        "top_variant": {
+          "variant": "PO>IR",
+          "items": 379,
+          "share": 0.36302681992337166
+        },
+        "top_deviations": [],
+        "deviation_reasons": {},
+        "intended_tree": "->('PO', *(X(tau,->(*('IR',tau),X(tau,*('CLR',tau)))),tau))",
+        "discovered_tree_im_f_20pct_noise": "->( 'PO', X( tau, ->( +( 'IR', X( tau, 'PRC' ) ), X( tau, 'xIR' ), X( tau, *( 'CLR', tau ) ) ) ), X( tau, 'DEL' ) )"
+      },
+      "Consignment": {
+        "items": 14498,
+        "variants": 44,
+        "conforming_items": 14498,
+        "conformance_rate": 1.0,
+        "mean_replay_fitness": 1.0,
+        "top_variant": {
+          "variant": "PO>GR",
+          "items": 12217,
+          "share": 0.8426679542005794
+        },
+        "top_deviations": [],
+        "deviation_reasons": {},
+        "intended_tree": "->('PO', X(tau,*('GR',tau)))",
+        "discovered_tree_im_f_20pct_noise": "->( 'PO', X( tau, 'PRC' ), +( X( tau, ->( X( tau, *( 'xGR', tau ) ), X( tau, 'DEL' ) ) ), X( tau, *( 'QTY', tau ) ), *( 'GR', tau ) ) )"
+      }
+    },
+    "core_activities": [
+      "PO",
+      "GR",
+      "IR",
+      "CLR",
+      "xGR",
+      "xIR",
+      "PRC",
+      "QTY",
+      "DEL"
+    ],
+    "overall_conformance_rate": 0.903211326241191,
+    "top_deviations_overall": [
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>IR>GR>CLR",
+        "items": 12469,
+        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>GR",
+        "items": 5867,
+        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>IR>GR",
+        "items": 1147,
+        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>QTY>GR",
+        "items": 628,
+        "why": "quantity changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>QTY>IR>GR>CLR",
+        "items": 537,
+        "why": "quantity changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>PRC>GR",
+        "items": 390,
+        "why": "price changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>xGR>xIR>CLR",
+        "items": 277,
+        "why": "goods receipt cancelled; invoice receipt cancelled"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>PRC>IR>GR>CLR",
+        "items": 271,
+        "why": "price changed"
+      }
+    ],
+    "total_items": 251734
+  },
+  "data_quality": {
+    "events_with_impossible_dates": 95,
+    "items_with_impossible_dates": 80,
+    "items_zero_value": 16385,
+    "items_value_changes": 4632
+  }
+}

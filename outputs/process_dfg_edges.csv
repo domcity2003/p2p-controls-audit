@@ -1,0 +1,178 @@
+item_category,src,dst,items
+"3-way match, invoice after GR",START,PO,15182
+"3-way match, invoice after GR",PO,GR,13154
+"3-way match, invoice after GR",GR,IR,13101
+"3-way match, invoice after GR",IR,CLR,11620
+"3-way match, invoice after GR",CLR,END,9404
+"3-way match, invoice after GR",GR,END,3239
+"3-way match, invoice after GR",IR,END,1587
+"3-way match, invoice after GR",PO,PRC,763
+"3-way match, invoice after GR",PRC,GR,933
+"3-way match, invoice after GR",PO,QTY,658
+"3-way match, invoice after GR",QTY,GR,705
+"3-way match, invoice after GR",PO,DEL,304
+"3-way match, invoice after GR",DEL,END,312
+"3-way match, invoice after GR",PO,END,285
+"3-way match, invoice after GR",GR,xGR,634
+"3-way match, invoice after GR",xGR,END,169
+"3-way match, invoice after GR",CLR,xIR,376
+"3-way match, invoice after GR",xIR,IR,364
+"3-way match, invoice after GR",IR,xIR,358
+"3-way match, invoice after GR",xIR,CLR,319
+"3-way match, invoice after GR",CLR,IR,1290
+"3-way match, invoice after GR",GR,QTY,156
+"3-way match, invoice after GR",QTY,IR,125
+"3-way match, invoice after GR",xGR,GR,394
+"3-way match, invoice after GR",xGR,IR,86
+"3-way match, invoice after GR",IR,GR,1295
+"3-way match, invoice after GR",xIR,END,84
+"3-way match, invoice after GR",IR,PRC,113
+"3-way match, invoice after GR",PRC,CLR,87
+"3-way match, invoice after GR",GR,PRC,166
+"3-way match, invoice after GR",PRC,IR,81
+"3-way match, invoice after GR",QTY,PRC,28
+"3-way match, invoice after GR",QTY,END,24
+"3-way match, invoice after GR",PO,xGR,18
+"3-way match, invoice after GR",xGR,xIR,17
+"3-way match, invoice after GR",CLR,PRC,130
+"3-way match, invoice after GR",PRC,END,78
+"3-way match, invoice after GR",PRC,QTY,26
+"3-way match, invoice after GR",CLR,GR,1582
+"3-way match, invoice after GR",IR,QTY,54
+"3-way match, invoice after GR",QTY,CLR,19
+"3-way match, invoice after GR",DEL,PRC,10
+"3-way match, invoice after GR",GR,CLR,754
+"3-way match, invoice after GR",PRC,DEL,7
+"3-way match, invoice after GR",xGR,DEL,11
+"3-way match, invoice after GR",QTY,DEL,6
+"3-way match, invoice after GR",GR,xIR,38
+"3-way match, invoice after GR",CLR,QTY,12
+"3-way match, invoice after GR",DEL,GR,5
+"3-way match, invoice after GR",xIR,GR,20
+"3-way match, invoice after GR",xGR,CLR,13
+"3-way match, invoice after GR",IR,xGR,20
+"3-way match, invoice after GR",xGR,PRC,4
+"3-way match, invoice after GR",PRC,xGR,2
+"3-way match, invoice after GR",CLR,xGR,17
+"3-way match, invoice after GR",xIR,PRC,2
+"3-way match, invoice after GR",xIR,xGR,3
+"3-way match, invoice after GR",DEL,QTY,2
+"3-way match, invoice after GR",CLR,DEL,1
+"3-way match, invoice after GR",PRC,xIR,2
+"3-way match, invoice after GR",QTY,xIR,1
+"3-way match, invoice before GR",START,PO,221010
+"3-way match, invoice before GR",PO,GR,172723
+"3-way match, invoice before GR",GR,IR,182391
+"3-way match, invoice before GR",IR,CLR,157204
+"3-way match, invoice before GR",CLR,END,172009
+"3-way match, invoice before GR",IR,END,25504
+"3-way match, invoice before GR",PO,IR,15402
+"3-way match, invoice before GR",IR,GR,17085
+"3-way match, invoice before GR",GR,CLR,14466
+"3-way match, invoice before GR",PO,QTY,12711
+"3-way match, invoice before GR",QTY,GR,13388
+"3-way match, invoice before GR",PO,DEL,7671
+"3-way match, invoice before GR",DEL,END,7730
+"3-way match, invoice before GR",GR,END,8445
+"3-way match, invoice before GR",PO,END,4878
+"3-way match, invoice before GR",PO,PRC,6667
+"3-way match, invoice before GR",PRC,GR,5191
+"3-way match, invoice before GR",IR,PRC,1883
+"3-way match, invoice before GR",PRC,CLR,1869
+"3-way match, invoice before GR",IR,xIR,2903
+"3-way match, invoice before GR",xIR,CLR,3252
+"3-way match, invoice before GR",CLR,IR,2896
+"3-way match, invoice before GR",xIR,IR,1652
+"3-way match, invoice before GR",PRC,QTY,1269
+"3-way match, invoice before GR",QTY,IR,1629
+"3-way match, invoice before GR",GR,PRC,1104
+"3-way match, invoice before GR",PRC,IR,1320
+"3-way match, invoice before GR",CLR,xIR,1892
+"3-way match, invoice before GR",xIR,END,1281
+"3-way match, invoice before GR",PO,xGR,946
+"3-way match, invoice before GR",xGR,xIR,792
+"3-way match, invoice before GR",PRC,END,469
+"3-way match, invoice before GR",GR,QTY,1596
+"3-way match, invoice before GR",GR,xIR,504
+"3-way match, invoice before GR",QTY,END,459
+"3-way match, invoice before GR",QTY,PRC,579
+"3-way match, invoice before GR",xGR,END,235
+"3-way match, invoice before GR",QTY,DEL,206
+"3-way match, invoice before GR",GR,xGR,720
+"3-way match, invoice before GR",xGR,GR,517
+"3-way match, invoice before GR",IR,QTY,773
+"3-way match, invoice before GR",DEL,GR,183
+"3-way match, invoice before GR",QTY,CLR,324
+"3-way match, invoice before GR",PRC,DEL,111
+"3-way match, invoice before GR",PRC,xGR,82
+"3-way match, invoice before GR",CLR,GR,133
+"3-way match, invoice before GR",DEL,QTY,88
+"3-way match, invoice before GR",CLR,QTY,113
+"3-way match, invoice before GR",xGR,DEL,50
+"3-way match, invoice before GR",xGR,IR,110
+"3-way match, invoice before GR",xGR,PRC,56
+"3-way match, invoice before GR",PRC,xIR,88
+"3-way match, invoice before GR",DEL,IR,26
+"3-way match, invoice before GR",DEL,PRC,37
+"3-way match, invoice before GR",CLR,PRC,68
+"3-way match, invoice before GR",xGR,QTY,91
+"3-way match, invoice before GR",CLR,DEL,25
+"3-way match, invoice before GR",IR,xGR,70
+"3-way match, invoice before GR",CLR,xGR,36
+"3-way match, invoice before GR",xGR,CLR,42
+"3-way match, invoice before GR",QTY,xIR,38
+"3-way match, invoice before GR",QTY,xGR,29
+"3-way match, invoice before GR",PO,xIR,12
+"3-way match, invoice before GR",xIR,DEL,10
+"3-way match, invoice before GR",DEL,CLR,15
+"3-way match, invoice before GR",xIR,QTY,11
+"3-way match, invoice before GR",xIR,GR,10
+"3-way match, invoice before GR",xIR,xGR,8
+"3-way match, invoice before GR",xIR,PRC,5
+"3-way match, invoice before GR",GR,DEL,4
+"3-way match, invoice before GR",IR,DEL,4
+"3-way match, invoice before GR",DEL,xGR,2
+2-way match,START,PO,1044
+2-way match,PO,IR,679
+2-way match,IR,END,386
+2-way match,PO,END,351
+2-way match,IR,CLR,297
+2-way match,CLR,END,297
+2-way match,PO,DEL,5
+2-way match,DEL,END,9
+2-way match,PO,PRC,9
+2-way match,PRC,IR,8
+2-way match,IR,xIR,10
+2-way match,xIR,CLR,10
+2-way match,CLR,IR,8
+2-way match,CLR,DEL,2
+2-way match,IR,PRC,1
+2-way match,PRC,END,1
+2-way match,PRC,DEL,1
+2-way match,IR,DEL,1
+Consignment,START,PO,14498
+Consignment,PO,GR,12614
+Consignment,GR,END,13292
+Consignment,PO,QTY,893
+Consignment,QTY,GR,1012
+Consignment,PO,END,569
+Consignment,PO,DEL,386
+Consignment,DEL,END,406
+Consignment,GR,QTY,255
+Consignment,GR,xGR,211
+Consignment,xGR,GR,109
+Consignment,xGR,END,84
+Consignment,QTY,END,135
+Consignment,QTY,DEL,26
+Consignment,PO,PRC,36
+Consignment,PRC,GR,21
+Consignment,PRC,END,12
+Consignment,DEL,QTY,10
+Consignment,xGR,QTY,10
+Consignment,DEL,GR,6
+Consignment,PRC,QTY,9
+Consignment,xGR,DEL,6
+Consignment,GR,DEL,4
+Consignment,QTY,xGR,2
+Consignment,xGR,PRC,4
+Consignment,QTY,PRC,2

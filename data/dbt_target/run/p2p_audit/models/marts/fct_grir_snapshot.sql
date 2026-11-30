@@ -14,8 +14,8 @@
 -- Amount = the item's net value: an UPPER-BOUND proxy, because partial deliveries cannot be
 -- valued (the log has no quantities). Age = days since the first goods receipt.
 with periods as (
-    select cast(d as date) as period_end
-    from generate_series(date '2018-01-31', date '2018-12-31', interval 1 month) t(d)
+    select cast(last_day(d) as date) as period_end
+    from generate_series(date '2018-01-01', date '2018-12-31', interval 1 month) t(d)
 ),
 ev as (
     select e.case_id, e.activity, e.ts

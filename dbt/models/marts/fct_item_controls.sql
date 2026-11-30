@@ -36,5 +36,19 @@ select
     -- C5: segregation of duties (human users only)
     (len(list_intersect(po_users, ir_users)) > 0)                                as c05a_same_user_po_and_invoice,
     (len(list_intersect(gr_users, ir_users)) > 0)                                as c05b_same_user_gr_and_invoice,
-    (len(list_intersect(po_users, gr_users)) > 0)                                as c05c_same_user_po_and_gr
+    (len(list_intersect(po_users, gr_users)) > 0)                                as c05c_same_user_po_and_gr,
+    -- C5d: the person who booked the invoice also cleared (paid) it
+    (len(list_intersect(ir_users, clear_users)) > 0)                             as c05d_same_user_invoice_and_payment
+    ,
+    -- Applicable population for each test (the denominator of its exception rate)
+    (item_category in ('3-way match, invoice after GR', '3-way match, invoice before GR') and n_clear > 0) as app_c01,
+    (item_category = '3-way match, invoice after GR' and n_ir > 0) as app_c01b,
+    (n_ir > 0)                                                                   as app_c02,
+    (first_vendor_invoice_ts is not null)                                        as app_c03,
+    (n_ir > 0)                                                                   as app_c03b,
+    (n_gr > 0 or n_ir > 0)                                                       as app_c04,
+    (len(po_users) > 0 and len(ir_users) > 0)                                    as app_c05a,
+    (len(gr_users) > 0 and len(ir_users) > 0)                                    as app_c05b,
+    (len(po_users) > 0 and len(gr_users) > 0)                                    as app_c05c,
+    (len(ir_users) > 0 and len(clear_users) > 0)                                 as app_c05d
 from {{ ref('fct_item') }}
