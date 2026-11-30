@@ -1,0 +1,7 @@
+p2p_audit:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "data/p2p.duckdb"   # relative to where dbt is run (the repo root)
+      threads: 4

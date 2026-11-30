@@ -1,0 +1,4 @@
+-- BPI 2019 publishes 251,734 items and 1,595,923 events. Returns a row if we lost any.
+select 'items' as what, count(*) as n from {{ ref('stg_cases') }} having count(*) <> 251734
+union all
+select 'events', count(*) from {{ ref('stg_events') }} having count(*) <> 1595923

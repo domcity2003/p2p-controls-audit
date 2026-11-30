@@ -1,0 +1,27 @@
+version: 2
+models:
+  - name: stg_cases
+    columns:
+      - name: case_id
+        tests: [unique, not_null]
+      - name: vendor
+        tests: [not_null]
+      - name: item_category
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['3-way match, invoice after GR', '3-way match, invoice before GR', '2-way match', 'Consignment']
+  - name: stg_events
+    columns:
+      - name: case_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_cases')
+              field: case_id
+      - name: activity
+        tests: [not_null]
+      - name: ts
+        tests: [not_null]
+      - name: net_worth_eur
+        tests: [not_null]

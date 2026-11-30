@@ -1,0 +1,24 @@
+version: 2
+models:
+  - name: fct_item
+    columns:
+      - name: case_id
+        tests: [unique, not_null]
+      - name: po_create_ts
+        tests: [not_null]
+      - name: po_value_eur
+        tests: [not_null]
+  - name: fct_item_controls
+    columns:
+      - name: case_id
+        tests: [unique, not_null]
+      - name: value_eur
+        tests: [not_null]
+  - name: dim_item_category
+    columns:
+      - name: item_category
+        tests: [unique, not_null]
+  - name: fct_grir_snapshot
+    columns:
+      - name: value_eur
+        tests: [not_null]

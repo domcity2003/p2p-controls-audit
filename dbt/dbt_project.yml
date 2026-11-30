@@ -1,0 +1,19 @@
+name: p2p_audit
+version: "0.1.0"
+config-version: 2
+profile: p2p_audit
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "../data/dbt_target"
+log-path: "../data/dbt_logs"
+models:
+  p2p_audit:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+vars:
+  # Duplicate-payment window in days
+  dup_window_days: 7
+  # First month end for the GR/IR accrual snapshots (runs monthly to 2018-12-31)
+  grir_first_period_end: "2018-01-31"
