@@ -31,8 +31,8 @@ def test_benford_uniform_digits_fail():
 
 
 def test_clopper_pearson_rule_of_three():
-    # 0 deviations in 59 items: upper 95% bound is just under 5% (the classic n=59 sample)
-    assert abs(stats.clopper_pearson_upper(0, 59) - 0.0487) < 0.0005
+    # 0 deviations in 59 items: upper 95% bound is just under 5% at n=59 (4.87% at n=60)
+    assert abs(stats.clopper_pearson_upper(0, 59) - 0.0495) < 0.0005
     assert stats.zero_deviation_sample_size(0.05) == 59
     assert stats.zero_deviation_sample_size(0.02) == 149
     assert stats.clopper_pearson_upper(10, 10) == 1.0

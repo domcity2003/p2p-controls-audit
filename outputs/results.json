@@ -537,9 +537,9 @@
             "upper_bound_95": 0.031142599414083726
           },
           "500": {
-            "sample_deviations": 2,
-            "sample_rate": 0.004,
-            "upper_bound_95": 0.012537605409672668
+            "sample_deviations": 3,
+            "sample_rate": 0.006,
+            "upper_bound_95": 0.015433734876752685
           }
         },
         "simulations": [
@@ -591,14 +591,14 @@
         "census_rate": 0.016680479742409954,
         "one_audit": {
           "60": {
-            "sample_deviations": 0,
-            "sample_rate": 0.0,
-            "upper_bound_95": 0.04870291331009749
+            "sample_deviations": 3,
+            "sample_rate": 0.05,
+            "upper_bound_95": 0.12418721047743608
           },
           "200": {
-            "sample_deviations": 2,
-            "sample_rate": 0.01,
-            "upper_bound_95": 0.031142599414083726
+            "sample_deviations": 1,
+            "sample_rate": 0.005,
+            "upper_bound_95": 0.023498470434950704
           },
           "500": {
             "sample_deviations": 8,
@@ -655,19 +655,19 @@
         "census_rate": 0.014900457159710957,
         "one_audit": {
           "60": {
-            "sample_deviations": 0,
-            "sample_rate": 0.0,
-            "upper_bound_95": 0.04870291331009749
+            "sample_deviations": 1,
+            "sample_rate": 0.016666666666666666,
+            "upper_bound_95": 0.07663999493450441
           },
           "200": {
-            "sample_deviations": 7,
-            "sample_rate": 0.035,
-            "upper_bound_95": 0.06473252213684852
+            "sample_deviations": 4,
+            "sample_rate": 0.02,
+            "upper_bound_95": 0.045180414994718726
           },
           "500": {
-            "sample_deviations": 5,
-            "sample_rate": 0.01,
-            "upper_bound_95": 0.020910322942267072
+            "sample_deviations": 8,
+            "sample_rate": 0.016,
+            "upper_bound_95": 0.028683663885716783
           }
         },
         "simulations": [
