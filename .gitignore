@@ -10,3 +10,5 @@ dbt_packages/
 .pytest_cache/
 scratch/
 outputs/results.json.tmp
+data/dbt_target/
+data/dbt_logs/

@@ -12,7 +12,7 @@ An internal-audit style test of a real multinational's purchasing process, run o
 - **GR/IR accrual at 2018-12-31:** 14,545 items, EUR 58.8M (upper bound). Ageing: 0-30 days EUR 25.4M, 31-60 EUR 11.6M, 61-90 EUR 5.0M, over 90 EUR 16.8M (28.6%). Quarter ends: 2018-03-31 EUR 23.7M, 2018-06-30 EUR 50.3M, 2018-09-30 EUR 41.9M, 2018-12-31 EUR 58.8M.
 - **Benford's law (first digit):** MAD 0.0047 = close conformity (n = 211,322); chi-square 682 vs critical 15.5, so it rejects, as it always does at this size. 104 of 119 vendors with 300+ items fail on their own (expected for catalog prices).
 - **Duplicate-payment candidates:** 1,723 pairs (1,817 items, 169 vendors): same vendor and value (>= EUR 1,000), different PO, cleared 1-7 days apart. 190,827 same-minute pairs were excluded as bulk payment runs. These are leads, not proven duplicates.
-- **Audit sample vs census:** after-the-fact POs are 1.67% in the census. A 60-item attribute sample found 3 and its 95% upper bound was 12.42%; 200 items gave 2.35%. Over 10,000 simulated audits the bound covered the true rate 96.7% of the time at n=200.
+- **Audit sample vs census:** after-the-fact POs are 1.67% in the census. A 60-item attribute sample found 2 and its 95% upper bound was 10.12%; 200 items gave 5.83%. Over 10,000 simulated audits the bound covered the true rate 96.7% of the time at n=200.
 
 Write-ups: [`outputs/audit_findings_memo.pdf`](outputs/audit_findings_memo.pdf) (the 2-page memo) and [`CONTROLS.md`](CONTROLS.md) (control matrix).
 

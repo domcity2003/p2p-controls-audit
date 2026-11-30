@@ -136,7 +136,7 @@ def duplicate_payments(con, min_value=1000.0) -> dict:
     d = q(con, "select * from fct_dup_payment_candidates")
     same_run = d[d.days_apart == 0]
     cand = d[(d.days_apart >= 1) & (d.value_eur >= min_value)].copy()
-    cand.sort_values("value_eur", ascending=False).to_csv("outputs/duplicate_payment_candidates.csv", index=False)
+    cand.sort_values(["value_eur", "case_id", "matched_case_id"], ascending=[False, True, True]).to_csv("outputs/duplicate_payment_candidates.csv", index=False)
     items = pd.unique(cand[["case_id", "matched_case_id"]].values.ravel())
     return {
         "window_days": 7,
@@ -174,7 +174,8 @@ def benford(con) -> dict:
 
 def sampling(con, seed=2019, tolerable=0.05) -> dict:
     """What would an auditor's attribute sample have concluded, vs the 100% census?"""
-    base = q(con, "select * from fct_item_controls")
+    # fixed row order, so the seeded sample picks the same items on every run
+    base = q(con, "select * from fct_item_controls order by case_id")
     out = {"tolerable_rate": tolerable,
            "zero_dev_n_at_5pct": stats.zero_deviation_sample_size(0.05),
            "zero_dev_n_at_2pct": stats.zero_deviation_sample_size(0.02),
