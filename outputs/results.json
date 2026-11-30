@@ -915,9 +915,13 @@
       "3-way match, invoice after GR": {
         "items": 15182,
         "variants": 582,
-        "conforming_items": 14416,
-        "conformance_rate": 0.9495455144249769,
-        "mean_replay_fitness": 0.997486203994213,
+        "conforming_items": 12079,
+        "conformance_rate": 0.795613226188908,
+        "alignment_crosscheck": {
+          "variants_checked": 150,
+          "agree_with_rule": 150,
+          "items_covered": 14750
+        },
         "top_variant": {
           "variant": "PO>GR>IR>CLR",
           "items": 7271,
@@ -925,50 +929,56 @@
         },
         "top_deviations": [
           {
+            "variant": "PO>PRC>GR>IR>CLR",
+            "items": 575,
+            "share": 0.037873797918587804,
+            "why": "price changed"
+          },
+          {
+            "variant": "PO>QTY>GR>IR>CLR",
+            "items": 423,
+            "share": 0.02786194177315242,
+            "why": "quantity changed"
+          },
+          {
+            "variant": "PO>DEL",
+            "items": 289,
+            "share": 0.019035700171255433,
+            "why": "PO item deleted"
+          },
+          {
+            "variant": "PO>GR>xGR",
+            "items": 164,
+            "share": 0.01080226584112765,
+            "why": "goods receipt cancelled"
+          },
+          {
             "variant": "PO>GR>IR>CLR>xIR>IR>CLR",
             "items": 109,
             "share": 0.007179554735871427,
             "why": "invoice receipt cancelled"
-          },
-          {
-            "variant": "PO>GR>IR>xIR>CLR>IR>CLR",
-            "items": 80,
-            "share": 0.005269397971281781,
-            "why": "invoice receipt cancelled"
-          },
-          {
-            "variant": "PO>GR>IR>CLR>IR>CLR",
-            "items": 76,
-            "share": 0.005005928072717692,
-            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
-          },
-          {
-            "variant": "PO>GR>IR>CLR>IR",
-            "items": 32,
-            "share": 0.0021077591885127122,
-            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
-          },
-          {
-            "variant": "PO>PRC>GR>IR>xIR>CLR>IR>CLR",
-            "items": 31,
-            "share": 0.00204189171387169,
-            "why": "invoice receipt cancelled; price changed"
           }
         ],
         "deviation_reasons": {
-          "invoice receipt cancelled": 277,
+          "price changed": 867,
+          "quantity changed": 730,
+          "invoice receipt cancelled": 359,
+          "goods receipt cancelled": 340,
+          "PO item deleted": 293,
           "out-of-order (e.g. invoice before receipt) or payment without invoice": 184,
-          "invoice receipt cancelled; price changed": 83,
-          "price changed": 83,
-          "invoice receipt cancelled; quantity changed": 33,
-          "quantity changed": 27,
+          "invoice receipt cancelled; price changed": 93,
+          "price changed; quantity changed": 63,
+          "invoice receipt cancelled; quantity changed": 44,
+          "goods receipt cancelled; invoice receipt cancelled": 38,
           "goods receipt cancelled; invoice receipt cancelled; price changed": 25,
-          "goods receipt cancelled": 15,
-          "goods receipt cancelled; invoice receipt cancelled": 15,
-          "goods receipt cancelled; price changed": 14,
+          "goods receipt cancelled; price changed": 21,
+          "price changed; PO item deleted": 18,
+          "quantity changed; PO item deleted": 7,
+          "goods receipt cancelled; PO item deleted": 6,
+          "goods receipt cancelled; quantity changed": 5,
           "invoice receipt cancelled; price changed; quantity changed": 5,
-          "price changed; quantity changed": 4,
-          "quantity changed; PO item deleted": 1
+          "goods receipt cancelled; quantity changed; PO item deleted": 4,
+          "goods receipt cancelled; price changed; PO item deleted": 1
         },
         "intended_tree": "->('PO', *(X(tau,->(*('GR',tau),X(tau,->(*('IR',tau),X(tau,*('CLR',tau)))))),tau))",
         "discovered_tree_im_f_20pct_noise": "->( 'PO', X( 'DEL', +( ->( *( 'GR', tau ), X( tau, +( *( 'IR', tau ), *( 'CLR', tau ) ) ) ), X( tau, +( X( tau, *( 'xGR', tau ) ), X( tau, *( 'PRC', tau ) ), X( tau, ->( X( tau, *( 'QTY', tau ) ), X( tau, *( 'xIR', tau ) ) ) ) ) ) ) ) )"
@@ -976,9 +986,13 @@
       "3-way match, invoice before GR": {
         "items": 221010,
         "variants": 1304,
-        "conforming_items": 197411,
-        "conformance_rate": 0.8932220261526628,
-        "mean_replay_fitness": 0.9803305629177732,
+        "conforming_items": 184575,
+        "conformance_rate": 0.8351432061897651,
+        "alignment_crosscheck": {
+          "variants_checked": 150,
+          "agree_with_rule": 150,
+          "items_covered": 218638
+        },
         "top_variant": {
           "variant": "PO>GR>IR>CLR",
           "items": 136589,
@@ -986,62 +1000,65 @@
         },
         "top_deviations": [
           {
-            "variant": "PO>IR>GR>CLR",
-            "items": 12469,
-            "share": 0.0564182616171214,
-            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
-          },
-          {
-            "variant": "PO>GR",
-            "items": 5867,
-            "share": 0.026546310121713948,
-            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
-          },
-          {
-            "variant": "PO>IR>GR",
-            "items": 1147,
-            "share": 0.005189810415818289,
-            "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
-          },
-          {
-            "variant": "PO>QTY>GR",
-            "items": 628,
-            "share": 0.0028415003845979818,
+            "variant": "PO>QTY>GR>IR>CLR",
+            "items": 7452,
+            "share": 0.0337179313153251,
             "why": "quantity changed"
           },
           {
-            "variant": "PO>QTY>IR>GR>CLR",
-            "items": 537,
-            "share": 0.0024297543097597392,
+            "variant": "PO>DEL",
+            "items": 7357,
+            "share": 0.03328808651192254,
+            "why": "PO item deleted"
+          },
+          {
+            "variant": "PO>PRC>GR>IR>CLR",
+            "items": 3566,
+            "share": 0.016135016515089817,
+            "why": "price changed"
+          },
+          {
+            "variant": "PO>QTY>GR>IR",
+            "items": 1505,
+            "share": 0.006809646622324782,
             "why": "quantity changed"
+          },
+          {
+            "variant": "PO>GR>IR>PRC>CLR",
+            "items": 1249,
+            "share": 0.005651327994208407,
+            "why": "price changed"
           }
         ],
         "deviation_reasons": {
-          "out-of-order (e.g. invoice before receipt) or payment without invoice": 19622,
-          "quantity changed": 1625,
-          "price changed": 897,
-          "invoice receipt cancelled": 502,
-          "goods receipt cancelled; invoice receipt cancelled": 303,
-          "price changed; quantity changed": 227,
-          "goods receipt cancelled": 86,
-          "goods receipt cancelled; invoice receipt cancelled; price changed": 78,
-          "invoice receipt cancelled; quantity changed": 73,
-          "goods receipt cancelled; PO item deleted": 42,
-          "PO item deleted": 34,
-          "invoice receipt cancelled; price changed": 34,
-          "goods receipt cancelled; invoice receipt cancelled; quantity changed": 14,
-          "goods receipt cancelled; quantity changed": 13,
-          "goods receipt cancelled; price changed; quantity changed": 11,
-          "goods receipt cancelled; price changed": 10,
-          "invoice receipt cancelled; price changed; quantity changed": 8,
+          "quantity changed": 12367,
+          "PO item deleted": 7559,
+          "price changed": 7228,
+          "invoice receipt cancelled": 4017,
+          "price changed; quantity changed": 2060,
+          "goods receipt cancelled; invoice receipt cancelled": 758,
+          "goods receipt cancelled": 586,
+          "invoice receipt cancelled; quantity changed": 489,
+          "invoice receipt cancelled; price changed": 304,
+          "quantity changed; PO item deleted": 267,
+          "goods receipt cancelled; quantity changed": 159,
+          "price changed; PO item deleted": 130,
+          "goods receipt cancelled; invoice receipt cancelled; price changed": 118,
+          "invoice receipt cancelled; price changed; quantity changed": 114,
+          "goods receipt cancelled; invoice receipt cancelled; quantity changed": 54,
+          "goods receipt cancelled; price changed": 50,
+          "goods receipt cancelled; PO item deleted": 45,
+          "goods receipt cancelled; price changed; quantity changed": 36,
+          "price changed; quantity changed; PO item deleted": 31,
+          "invoice receipt cancelled; PO item deleted": 26,
+          "out-of-order (e.g. invoice before receipt) or payment without invoice": 8,
+          "invoice receipt cancelled; quantity changed; PO item deleted": 8,
           "goods receipt cancelled; quantity changed; PO item deleted": 5,
-          "quantity changed; PO item deleted": 5,
-          "paid with no invoice receipt on file": 3,
+          "goods receipt cancelled; invoice receipt cancelled; price changed; quantity changed": 5,
+          "goods receipt cancelled; invoice receipt cancelled; PO item deleted": 4,
           "goods receipt cancelled; price changed; PO item deleted": 3,
-          "goods receipt cancelled; invoice receipt cancelled; price changed; quantity changed": 1,
-          "goods receipt cancelled; invoice receipt cancelled; PO item deleted": 1,
-          "goods receipt cancelled; price changed; quantity changed; PO item deleted": 1,
-          "price changed; PO item deleted": 1
+          "paid with no invoice receipt on file": 3,
+          "goods receipt cancelled; price changed; quantity changed; PO item deleted": 1
         },
         "intended_tree": "->('PO', *(X(tau,X(*('GR',tau),->(X(*('IR',tau),+(*('GR',tau),*('IR',tau))),X(tau,*('CLR',tau))))),tau))",
         "discovered_tree_im_f_20pct_noise": "->( 'PO', X( 'DEL', ->( +( *( 'GR', tau ), X( tau, +( X( tau, *( 'QTY', tau ) ), X( tau, ->( 'PRC', X( tau, 'xGR' ) ) ) ) ) ), X( tau, 'xIR' ), *( 'IR', tau ), *( 'CLR', tau ) ) ) )"
@@ -1049,32 +1066,121 @@
       "2-way match": {
         "items": 1044,
         "variants": 13,
-        "conforming_items": 1044,
-        "conformance_rate": 1.0,
-        "mean_replay_fitness": 1.0,
+        "conforming_items": 1019,
+        "conformance_rate": 0.9760536398467433,
+        "alignment_crosscheck": {
+          "variants_checked": 13,
+          "agree_with_rule": 13,
+          "items_covered": 1044
+        },
         "top_variant": {
           "variant": "PO>IR",
           "items": 379,
           "share": 0.36302681992337166
         },
-        "top_deviations": [],
-        "deviation_reasons": {},
+        "top_deviations": [
+          {
+            "variant": "PO>DEL",
+            "items": 5,
+            "share": 0.004789272030651341,
+            "why": "PO item deleted"
+          },
+          {
+            "variant": "PO>PRC>IR>CLR",
+            "items": 4,
+            "share": 0.0038314176245210726,
+            "why": "price changed"
+          },
+          {
+            "variant": "PO>IR>xIR>CLR>IR",
+            "items": 4,
+            "share": 0.0038314176245210726,
+            "why": "invoice receipt cancelled"
+          },
+          {
+            "variant": "PO>IR>xIR>CLR>IR>CLR",
+            "items": 3,
+            "share": 0.0028735632183908046,
+            "why": "invoice receipt cancelled"
+          },
+          {
+            "variant": "PO>PRC>IR",
+            "items": 3,
+            "share": 0.0028735632183908046,
+            "why": "price changed"
+          }
+        ],
+        "deviation_reasons": {
+          "price changed": 8,
+          "invoice receipt cancelled": 7,
+          "PO item deleted": 6,
+          "invoice receipt cancelled; PO item deleted": 2,
+          "invoice receipt cancelled; price changed": 1,
+          "price changed; PO item deleted": 1
+        },
         "intended_tree": "->('PO', *(X(tau,->(*('IR',tau),X(tau,*('CLR',tau)))),tau))",
         "discovered_tree_im_f_20pct_noise": "->( 'PO', X( tau, ->( +( 'IR', X( tau, 'PRC' ) ), X( tau, 'xIR' ), X( tau, *( 'CLR', tau ) ) ) ), X( tau, 'DEL' ) )"
       },
       "Consignment": {
         "items": 14498,
         "variants": 44,
-        "conforming_items": 14498,
-        "conformance_rate": 1.0,
-        "mean_replay_fitness": 1.0,
+        "conforming_items": 12786,
+        "conformance_rate": 0.8819147468616361,
+        "alignment_crosscheck": {
+          "variants_checked": 44,
+          "agree_with_rule": 44,
+          "items_covered": 14498
+        },
         "top_variant": {
           "variant": "PO>GR",
           "items": 12217,
           "share": 0.8426679542005794
         },
-        "top_deviations": [],
-        "deviation_reasons": {},
+        "top_deviations": [
+          {
+            "variant": "PO>QTY>GR",
+            "items": 778,
+            "share": 0.053662574148158365,
+            "why": "quantity changed"
+          },
+          {
+            "variant": "PO>DEL",
+            "items": 370,
+            "share": 0.02552076148434267,
+            "why": "PO item deleted"
+          },
+          {
+            "variant": "PO>GR>QTY>GR",
+            "items": 136,
+            "share": 0.009380604221271899,
+            "why": "quantity changed"
+          },
+          {
+            "variant": "PO>GR>xGR>GR",
+            "items": 84,
+            "share": 0.005793902607256173,
+            "why": "goods receipt cancelled"
+          },
+          {
+            "variant": "PO>GR>xGR",
+            "items": 71,
+            "share": 0.004897227203752241,
+            "why": "goods receipt cancelled"
+          }
+        ],
+        "deviation_reasons": {
+          "quantity changed": 1056,
+          "PO item deleted": 379,
+          "goods receipt cancelled": 161,
+          "quantity changed; PO item deleted": 35,
+          "goods receipt cancelled; quantity changed": 35,
+          "price changed": 26,
+          "price changed; quantity changed": 8,
+          "goods receipt cancelled; PO item deleted": 5,
+          "goods receipt cancelled; price changed": 4,
+          "price changed; quantity changed; PO item deleted": 2,
+          "goods receipt cancelled; price changed; PO item deleted": 1
+        },
         "intended_tree": "->('PO', X(tau,*('GR',tau)))",
         "discovered_tree_im_f_20pct_noise": "->( 'PO', X( tau, 'PRC' ), +( X( tau, ->( X( tau, *( 'xGR', tau ) ), X( tau, 'DEL' ) ) ), X( tau, *( 'QTY', tau ) ), *( 'GR', tau ) ) )"
       }
@@ -1090,55 +1196,55 @@
       "QTY",
       "DEL"
     ],
-    "overall_conformance_rate": 0.903211326241191,
+    "overall_conformance_rate": 0.836037245664074,
     "top_deviations_overall": [
       {
         "item_category": "3-way match, invoice before GR",
-        "variant": "PO>IR>GR>CLR",
-        "items": 12469,
-        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+        "variant": "PO>QTY>GR>IR>CLR",
+        "items": 7452,
+        "why": "quantity changed"
       },
       {
         "item_category": "3-way match, invoice before GR",
-        "variant": "PO>GR",
-        "items": 5867,
-        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+        "variant": "PO>DEL",
+        "items": 7357,
+        "why": "PO item deleted"
       },
       {
         "item_category": "3-way match, invoice before GR",
-        "variant": "PO>IR>GR",
-        "items": 1147,
-        "why": "out-of-order (e.g. invoice before receipt) or payment without invoice"
+        "variant": "PO>PRC>GR>IR>CLR",
+        "items": 3566,
+        "why": "price changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>QTY>GR>IR",
+        "items": 1505,
+        "why": "quantity changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>GR>IR>PRC>CLR",
+        "items": 1249,
+        "why": "price changed"
+      },
+      {
+        "item_category": "3-way match, invoice before GR",
+        "variant": "PO>GR>IR>xIR>CLR>IR>CLR",
+        "items": 807,
+        "why": "invoice receipt cancelled"
+      },
+      {
+        "item_category": "Consignment",
+        "variant": "PO>QTY>GR",
+        "items": 778,
+        "why": "quantity changed"
       },
       {
         "item_category": "3-way match, invoice before GR",
         "variant": "PO>QTY>GR",
         "items": 628,
         "why": "quantity changed"
-      },
-      {
-        "item_category": "3-way match, invoice before GR",
-        "variant": "PO>QTY>IR>GR>CLR",
-        "items": 537,
-        "why": "quantity changed"
-      },
-      {
-        "item_category": "3-way match, invoice before GR",
-        "variant": "PO>PRC>GR",
-        "items": 390,
-        "why": "price changed"
-      },
-      {
-        "item_category": "3-way match, invoice before GR",
-        "variant": "PO>xGR>xIR>CLR",
-        "items": 277,
-        "why": "goods receipt cancelled; invoice receipt cancelled"
-      },
-      {
-        "item_category": "3-way match, invoice before GR",
-        "variant": "PO>PRC>IR>GR>CLR",
-        "items": 271,
-        "why": "price changed"
       }
     ],
     "total_items": 251734

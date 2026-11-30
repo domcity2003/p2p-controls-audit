@@ -13,6 +13,7 @@ Method
 from __future__ import annotations
 
 import json
+import re
 import warnings
 
 import pandas as pd
@@ -52,6 +53,17 @@ INTENDED = {
         f"->('PO', *(X(tau,->({R('IR')},X(tau,{R('CLR')}))),tau))",
     "Consignment":
         f"->('PO', X(tau,{R('GR')}))",
+}
+
+
+# The same intended flows as regular expressions over the collapsed variant string. These decide
+# fit for every variant (fast and exact for these regular languages); PM4Py alignments on the most
+# frequent variants cross-check them (see run()).
+INTENDED_RE = {
+    "3-way match, invoice after GR": r"PO(?:>GR(?:>IR(?:>CLR)?)?)*",
+    "3-way match, invoice before GR": r"PO(?:>(?:GR|(?:GR>)*IR(?:>(?:GR|IR))*(?:>CLR)?))*",
+    "2-way match": r"PO(?:>IR(?:>CLR)?)*",
+    "Consignment": r"PO(?:>GR)?",
 }
 
 
@@ -111,7 +123,13 @@ def run(con) -> dict:
     for cat, tree_str in INTENDED.items():
         g = t[t.item_category == cat]
         vc = g["variant"].value_counts()
-        rep = replay_variants(vc.index.tolist(), tree_str)
+        rx = re.compile(INTENDED_RE[cat])
+        rep = {v: {"fit": bool(rx.fullmatch(v))} for v in vc.index}
+        top = vc.index.tolist()[:150]
+        al = replay_variants(top, tree_str)
+        agree = sum(al[v]["fit"] == rep[v]["fit"] for v in top)
+        for v in rep:
+            rep[v]["fitness"] = al[v]["fitness"] if v in al else float("nan")
         tab = pd.DataFrame({"variant": vc.index, "items": vc.values})
         tab["share"] = tab["items"] / tab["items"].sum()
         tab["fits_intended_flow"] = tab["variant"].map(lambda v: rep[v]["fit"])
@@ -129,7 +147,8 @@ def run(con) -> dict:
             "variants": int(len(tab)),
             "conforming_items": fit_items,
             "conformance_rate": fit_items / n,
-            "mean_replay_fitness": float((tab["replay_fitness"] * tab["items"]).sum() / n),
+            "alignment_crosscheck": {"variants_checked": len(top), "agree_with_rule": int(agree),
+                                     "items_covered": int(vc.iloc[:150].sum())},
             "top_variant": tab.iloc[0][["variant", "items", "share"]].to_dict(),
             "top_deviations": dev[["variant", "items", "share", "why"]].to_dict("records"),
             "deviation_reasons": {k: int(v) for k, v in why.items()},
